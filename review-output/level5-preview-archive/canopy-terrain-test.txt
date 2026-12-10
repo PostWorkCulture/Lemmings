@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {materialContours} from '../src/canopy-terrain.js';
+import {Game} from '../src/engine.js';
+function area(loops){return loops.reduce((sum,p)=>sum+p.reduce((a,v,i)=>{const next=p[(i+1)%p.length];return a+(v[0]*next[1]-next[0]*v[1])/2;},0),0);}
+test('material outlines preserve disconnected islands, holes, single cells and diagonal contacts',()=>{
+ const w=8,h=8,mask=new Uint8Array(w*h);
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++)if((x<5&&y<5&&!(x>1&&x<4&&y>1&&y<4))||(x===5&&y===5)||(x===7&&y===7))mask[y*w+x]=1;
+ const before=mask.slice();assert.equal(area(materialContours(mask,w,h,1)),mask.reduce((n,v)=>n+v,0));assert.deepEqual(mask,before);
+});
+test('level-five outlines cover precisely the physical terrain, including cut tunnels and screen edges',()=>{
+ const g=new Game(4);
+ for(let state=0;state<3;state++){
+  if(state===1)g.rect(725,145,28,95,0);
+  if(state===2)g.rect(565,148,60,4,3);
+  const before=g.terrain.slice();
+  for(const type of [1,2,3]){
+   let expected=0;for(let i=0;i<g.hazardY*1000;i++)if(g.terrain[i]===type)expected++;
+   assert.equal(area(materialContours(g.terrain,1000,g.height,type,g.hazardY)),expected);
+  }assert.deepEqual(g.terrain,before);
+ }
+});

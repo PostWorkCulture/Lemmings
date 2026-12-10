@@ -1,0 +1,101 @@
+1. The Hollow Oak: 10/10 saved
+2. Woodland Crossing: 10/10 saved
+3. The Hidden Hollow: 10/10 saved
+4. The Old Sawmill: 10/10 saved
+5. Treetop Trail: 10/10 saved
+6. The Badger Burrow: 10/10 saved
+7. Acorn Staircase: 10/10 saved
+8. Heartwood Hollow: 10/10 saved
+9. The Root Cellar: 10/10 saved
+10. Moonlit Canopy: 10/10 saved
+11. The Ant Architects: 8/8 saved
+12. A Shell of a Journey: 5/5 saved
+13. Honey, I Shrunk the Lemmings: 6/6 saved
+14. Feather Your Nest: 8/8 saved
+15. The Walnut Locksmith: 5/5 saved
+16. Making a Mountain of a Molehill: 5/5 saved
+17. Silk Road: 6/6 saved
+18. The Chrysalis Crossing: 5/5 saved
+19. Beetle Backroad: 5/5 saved
+20. Do Not Wake the Hedgehog: 10/10 saved
+21. The Split Glacier: 10/10 saved
+22. Stairway to the Summit: 10/10 saved
+23. The Frozen Arch: 10/10 saved
+24. Across the Avalanche Bowl: 10/10 saved
+25. Inside the Iceberg: 10/10 saved
+26. Snowshoe Switchback: 10/10 saved
+27. The Blue Ice Cathedral: 10/10 saved
+28. Cornice Country: 10/10 saved
+29. The Hidden Summit: 10/10 saved
+30. Glacier Loop: 10/10 saved
+31. Honeycomb Hollow: 6/6 saved
+32. Ribbonfall Ravine: 5/5 saved
+33. Waferworks: 5/5 saved
+34. Gummy Grotto: 8/8 saved
+35. Meringue Summit: 6/6 saved
+36. Liquorice Lock: 5/5 saved
+37. Bonbon Borough: 6/6 saved
+38. Peppermint Aqueduct: 5/5 saved
+39. Macaron Switchback: 8/8 saved
+40. Sugar Cathedral: 5/5 saved
+41. Into the Caldera: 10/10 saved
+42. Basalt Rendezvous: 10/10 saved
+43. The Magma Circuit: 10/10 saved
+44. Three Crater Crossing: 10/10 saved
+45. Last Lemming from the Furnace: 10/10 saved
+46. The Cinder Crossing: 10/10 saved
+47. Obsidian Labyrinth: 10/10 saved
+48. The Ashfall Chute: 10/10 saved
+49. Up the Chimney: 10/10 saved
+50. Escape from Emberjaw: 10/10 saved
+51. Pinball Panic: 5/5 saved
+52. Headphone Highway: 8/8 saved
+53. Cassette Canyon: 6/6 saved
+54. Synth Summit: 5/5 saved
+55. Joystick Junction: 5/5 saved
+56. Laser Harp: 8/8 saved
+57. Turntable Terrace: 5/5 saved
+58. Neon Raceway: 6/6 saved
+59. Inside the Cabinet: 5/5 saved
+60. Fibre-optic Crown: 10/10 saved
+61. Slingshot Salvage: 5/5 saved
+62. Comet Corkscrew: 8/8 saved
+63. Lunar Lander: 6/6 saved
+64. Asteroid Foundry: 5/5 saved
+65. Rocket Graveyard: 5/5 saved
+66. Satellite Sling: 8/8 saved
+67. Meteor Mail: 5/5 saved
+68. Frozen Relay: 6/6 saved
+69. Saturn Within: 5/5 saved
+70. Observatory Ascent: 10/10 saved
+71. Takeaway Tangle: 5/5 saved
+72. Breakfast Breakout: 8/8 saved
+73. Sushi Express: 6/6 saved
+74. Taco Gorge: 5/5 saved
+75. Pretzel Pass: 5/5 saved
+76. Noodle Nest: 8/8 saved
+77. Waffle Works: 5/5 saved
+78. Melon Drop: 6/6 saved
+79. Croissant Cavern: 5/5 saved
+80. Cheese Fortress: 10/10 saved
+81. Cup Final: 5/5 saved
+82. Centre Court: 8/8 saved
+83. Skatepark Switchback: 6/6 saved
+84. Cricket Crease: 5/5 saved
+85. Bowling Alley: 5/5 saved
+86. Rugby Run: 8/8 saved
+87. Climbing Club: 5/5 saved
+88. Poolside Plunge: 6/6 saved
+89. Golf Gully: 5/5 saved
+90. Velodrome Vault: 10/10 saved
+91. Backbone Bridge: 5/5 saved
+92. The Eggscape: 8/8 saved
+93. Amber Falls: 6/6 saved
+94. Triceratops Trail: 5/5 saved
+95. Stegosaur Steps: 5/5 saved
+96. Pterosaur Perch: 8/8 saved
+97. Footprint Hollow: 5/5 saved
+98. Root of the Rex: 6/6 saved
+99. Volcanic Nursery: 5/5 saved
+100. Brontosaurus Bend: 10/10 saved
+{"before":1430,"after":737,"retimed":41}

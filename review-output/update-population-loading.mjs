@@ -1,0 +1,1 @@
+import {readFileSync,writeFileSync} from 'node:fs';let s=readFileSync('index.html','utf8');s=s.replace('id="level-number">1 / 20','id="level-number">1 / 100').replace('id="target-count">/16','id="target-count">/8').replace('id="star-total">20','id="star-total">10');writeFileSync('index.html',s);

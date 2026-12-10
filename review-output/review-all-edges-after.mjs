@@ -1,0 +1,7 @@
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE);import {mkdir,writeFile} from 'node:fs/promises';
+const b=await chromium.launch({channel:'msedge',headless:true});const p=await b.newPage({viewport:{width:1400,height:1000}});const errors=[];p.on('pageerror',e=>errors.push(e.message));const dir='review-output/edges-after';await mkdir(dir,{recursive:true});
+await p.goto('http://127.0.0.1:4174/original-worlds.html#1',{waitUntil:'networkidle'});
+for(let n=1;n<=100;n++){await p.evaluate(n=>{location.hash=String(n)},n);await p.waitForFunction(n=>document.querySelector('#title').textContent.startsWith(n+'.'),n);await p.waitForTimeout(100);await p.locator('#landscape').screenshot({path:`${dir}/level-${n}.png`});if(n%10===0)console.log('Captured '+n+'/100');}
+await writeFile(dir+'/errors.json',JSON.stringify(errors));
+for(let ch=0;ch<10;ch++){await p.setContent(`<style>body{margin:0;background:#101818;color:white;font:16px system-ui}.grid{display:grid;grid-template-columns:repeat(5,300px);gap:8px}img{width:300px;height:330px;object-fit:contain;background:#080f11}figure{margin:0}</style><div class="grid">${Array.from({length:10},(_,i)=>{const n=ch*10+i+1;return `<figure>Level ${n}<img src="http://127.0.0.1:4174/${dir}/level-${n}.png"></figure>`;}).join('')}</div>`);await p.evaluate(()=>Promise.all([...document.images].map(i=>i.decode())));await p.setViewportSize({width:1540,height:735});await p.screenshot({path:`${dir}/chapter-${ch}.png`,fullPage:true});}console.log(JSON.stringify({errors}));await b.close();
+

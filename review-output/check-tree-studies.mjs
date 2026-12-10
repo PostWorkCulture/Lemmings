@@ -1,0 +1,2 @@
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE);
+const b=await chromium.launch({channel:'msedge',headless:true});try{const p=await b.newPage({viewport:{width:1600,height:1100}});const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:4174/forest-tree-review.html');await p.waitForFunction(()=>document.body.dataset.ready==='true',null,{timeout:60000});await p.screenshot({path:'review-output/tree-studies.png',fullPage:true});console.log(JSON.stringify({errors}));}finally{await b.close();}

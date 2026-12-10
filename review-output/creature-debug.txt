@@ -1,0 +1,87 @@
+LEVEL 8
+change 2 126 378 1 walk
+401 366 381 1 walk
+change 621 490 328 1 walk
+802 608 316 1 walk
+change 1056 754 385 1 walk
+1203 850 397 1 walk
+change 1223 865 397 1 ladder
+change 1431 877 168 1 walk
+change 1445 885 168 -1 walk
+change 1471 869 168 -1 fall
+change 1539 869 397 -1 lost
+events [
+  { tick: 187, id: 1, skill: 'attract' },
+  { tick: 229, id: 0, skill: 'platform' },
+  { tick: 361, id: 0, skill: 'walk' },
+  { tick: 565, id: 0, skill: 'bash' },
+  { tick: 1000, id: 0, skill: 'bash' }
+]
+effects []
+LEVEL 25
+change 2 903 73 -1 walk
+change 305 724 202 -1 walk
+401 662 194 -1 walk
+change 693 502 177 -1 fall
+802 502 273 -1 fall
+change 954 502 409 -1 walk
+change 955 502 409 1 walk
+1203 645 410 1 walk
+change 1373 754 438 -1 walk
+1604 604 409 -1 walk
+change 1744 514 409 1 walk
+2005 684 418 1 walk
+change 2114 754 438 -1 walk
+2406 564 409 -1 walk
+change 2485 514 409 1 walk
+2807 723 438 1 walk
+change 2855 754 438 -1 walk
+3208 524 409 -1 walk
+change 3226 514 409 1 walk
+change 3596 754 438 -1 walk
+3609 745 438 -1 walk
+change 3967 514 409 1 walk
+4010 542 409 1 walk
+change 4337 754 438 -1 walk
+4411 706 429 -1 walk
+events [
+  { tick: 1, id: 0, skill: 'float' },
+  { tick: 186, id: 1, skill: 'float' },
+  { tick: 187, id: 1, skill: 'attract' },
+  { tick: 249, id: 0, skill: 'bash' },
+  { tick: 371, id: 2, skill: 'float' },
+  { tick: 556, id: 3, skill: 'float' },
+  { tick: 648, id: 0, skill: 'dig' },
+  { tick: 741, id: 4, skill: 'float' },
+  { tick: 1038, id: 0, skill: 'platform' },
+  { tick: 1158, id: 0, skill: 'walk' },
+  { tick: 1357, id: 0, skill: 'bash' },
+  { tick: 1358, id: 0, skill: 'walk' },
+  { tick: 1358, id: 0, skill: 'bash' },
+  { tick: 1359, id: 0, skill: 'walk' }
+]
+effects []
+LEVEL 27
+change 2 106 357 1 walk
+401 355 313 1 bash
+change 422 361 313 1 walk
+change 797 576 231 1 walk
+802 579 231 1 walk
+change 983 669 227 -1 walk
+1203 526 245 -1 walk
+1604 266 354 -1 walk
+2005 175 357 -1 walk
+2406 175 357 -1 walk
+2807 175 357 -1 walk
+3208 175 357 -1 walk
+3609 175 357 -1 walk
+4010 175 357 -1 walk
+4411 175 357 -1 walk
+events [
+  { tick: 187, id: 1, skill: 'attract' },
+  { tick: 366, id: 0, skill: 'bash' },
+  { tick: 605, id: 0, skill: 'build' },
+  { tick: 874, id: 0, skill: 'bash' },
+  { tick: 970, id: 0, skill: 'walk' }
+]
+effects []

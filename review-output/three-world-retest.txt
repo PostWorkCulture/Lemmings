@@ -1,0 +1,29 @@
+✔ thirty physical-terrain maps form three ten-level chapters with permanent save IDs (2.2729ms)
+✔ exactly ten percent are vertical expeditions, one per chapter (0.2655ms)
+✔ chapter boundaries unlock the next two displayed maps, not the next save IDs (0.5058ms)
+✔ completed active maps remain replayable after moving to a later chapter (0.2588ms)
+✔ archived worlds cannot count stars, unlock or interrupt the active campaign (1.8152ms)
+✔ archived current levels fall back safely without erasing player results (5.352ms)
+✔ 25 new campaign maps preserve existing IDs and form five coherent chapters (193.4243ms)
+✔ every new chapter has a majority-terrain map before any construction (2888.2169ms)
+✔ all new maps need intervention rather than rescuing themselves (4046.5215ms)
+✔ archived expansion scores survive merges without resuming withdrawn levels (1.663ms)
+✔ the new game starts empty instead of importing legacy progress (6.3909ms)
+✔ cloud merge retains best stars, rescues and fastest perfect time (0.5248ms)
+✔ accounts cannot be rebound or shared by different local players (1.1232ms)
+✔ malformed remote results are discarded (0.3985ms)
+✔ perfect rescues and saved counts use each level total (1.6651ms)
+✔ new-game reset persists once and rejects old cloud progress (3.0146ms)
+✔ every active level has a smaller but viable rescue party and proportional target (2.6805ms)
+✔ whole-party parachutes track the smaller population; specialist budgets stay useful (0.3036ms)
+✔ population migration scales historical counts once and preserves stars, times and unlocked maps (0.6546ms)
+✔ all existing local players migrate independently without resetting their progress (4.2447ms)
+✔ old and new cloud snapshots merge without repeatedly halving scores (3.5503ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7411.1765

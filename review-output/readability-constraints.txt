@@ -1,0 +1,12 @@
+✔ the hundred active campaign and archived review demonstrations rescue every lemming within their target time (15289.8501ms)
+✔ terrain shaping preserves every hard pixel and only adds excavatable ground above hazards (1025.5445ms)
+✔ each campaign chapter includes a majority-terrain adventure (7950.5025ms)
+✔ Lava Land replaces all ten circus maps with dangerous lava and no circus props (2.4546ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16577.1133

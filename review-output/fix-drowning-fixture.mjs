@@ -1,0 +1,1 @@
+import {readFileSync,writeFileSync} from 'node:fs';const p='tests/impact.test.js';let s=readFileSync(p,'utf8');s=s.replace('g.spawned=20','g.spawned=g.level.total').replace('g.saved=19','g.saved=g.level.total-1');writeFileSync(p,s);

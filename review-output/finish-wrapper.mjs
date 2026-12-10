@@ -1,0 +1,3 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+let s=readFileSync('src/art.js','utf8').replace('export function renderTerrain(game,canvas) {','export function renderTerrain(game,canvas) {\n  paintTerrain(game,canvas);\n  softenTerrainCorners(canvas.getContext(\'2d\'),game);\n}\nfunction paintTerrain(game,canvas) {').replaceAll(';softenTerrainCorners(c,game);return;',';return;');writeFileSync('src/art.js',s);
+s=readFileSync('src/sculpted-materials.js','utf8').replace(',d=image.data,depth=new Uint16Array(w);',',d=image.data;').replace(/ for\(let y=0;y<y0;y\+\+\)for\(let x=x0;x<x1;x\+\+\)depth\[x\]=t\[y\*w\+x\]===1\?depth\[x\]\+1:0;\r?\n/,'').replace('if(t[p]!==1){depth[x]=0;continue;}depth[x]++;','if(t[p]!==1)continue;');writeFileSync('src/sculpted-materials.js',s);

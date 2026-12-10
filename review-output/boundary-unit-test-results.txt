@@ -1,0 +1,12 @@
+✔ outer landforms continue to both edges with their real soft and hard materials (7.5825ms)
+✔ free-standing interior islands and archived illustrated terrain are never stretched (1.4017ms)
+✔ different outer shelf margins all reach the same edge without sealing their vertical separation (1.1863ms)
+✔ all 30 final masks extend their outer landforms without changing central puzzles or route clearances (6170.3086ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6455.2254

@@ -1,0 +1,10 @@
+✔ the hundred active campaign and archived review demonstrations rescue every lemming within their target time (11984.1068ms)
+✔ terrain shaping preserves every hard pixel and only adds excavatable ground above hazards (903.8767ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13729.9434

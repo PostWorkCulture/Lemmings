@@ -1,0 +1,7 @@
+import {CAMPAIGN} from '../src/levels.js';import {solveLevel} from '../tests/campaign-solutions.js';import {readFileSync,writeFileSync} from 'node:fs';
+const records=JSON.parse(readFileSync('src/original-rescue-routes.json')),times={},results=[];
+for(const l of CAMPAIGN){const old=records[l.id],g=solveLevel(l.id);if(g.saved!==l.total||g.lost||g.result!=='win')throw Error(JSON.stringify({level:l.id,name:l.name,saved:g.saved,total:l.total,result:g.result,lost:g.lost,tick:g.tick}));
+ const gained=Math.max(0,(old.ticks-g.tick)/60),time=Math.max(45,Math.ceil((g.tick/60+20)/5)*5,l.targetTime-Math.floor(gained/5)*5);
+ times[l.id]=Math.min(l.targetTime,time);records[l.id]={ticks:g.tick,saved:g.saved,events:g.events};results.push({id:l.id,level:l.campaignIndex+1,name:l.name,from:l.populationOriginal.total,to:l.total,target:l.target,timeBefore:l.targetTime,timeAfter:times[l.id],seconds:g.tick/60,secondsSaved:gained});console.log(l.campaignIndex+1+'. '+l.name+': '+g.saved+'/'+l.total+' saved');}
+writeFileSync('src/population-times.js','// Preserve the existing planning allowance; remove only measured procession time.\nexport const POPULATION_TARGET_TIMES='+JSON.stringify(times)+';\n');
+writeFileSync('src/original-rescue-routes.json',JSON.stringify(records));writeFileSync('review-output/population-audit.json',JSON.stringify(results,null,2));console.log(JSON.stringify({before:results.reduce((n,r)=>n+r.from,0),after:results.reduce((n,r)=>n+r.to,0),retimed:results.filter(r=>r.timeBefore!==r.timeAfter).length}));

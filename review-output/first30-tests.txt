@@ -1,0 +1,764 @@
+
+> lemmings-mossy-hollows@0.1.0 test
+> node --test
+
+✔ ten landscape chapters provide valid skills (1.6213ms)
+✔ basher removes soft wall but never steel (258.4253ms)
+✔ miner digs a continuous descending tunnel (4.4121ms)
+✔ permanent parachute prevents a lethal fall without duplicate spending (4.9503ms)
+✔ climber scales a wall and steps onto its top (4.025ms)
+✔ platformer spans horizontally and stacker builds upward (11.6528ms)
+✔ jump crosses a short pit (3.3286ms)
+✔ runner moves faster and turner reverses direction (4.3548ms)
+✔ attractor holds walkers until released (3.0423ms)
+✔ exploder sacrifices one lemming and respects steel (3.5932ms)
+✔ swimmer survives water but not lava (5.7749ms)
+✔ ladders and poles transport walkers to their destination (7.4888ms)
+✔ trampoline launches and safely lands a walker (3.5647ms)
+✔ switch permanently disables its timed trap and reset restores it (15.4529ms)
+✔ shuttle has stationary boarding windows and reaches both banks (1.1081ms)
+✔ factory cogs never intersect lava at any map depth (1.2441ms)
+✔ only cogs touching water generate contact splashes (0.4356ms)
+✔ Attractor releases the crowd with attract and no stock (183.1143ms)
+✔ Attractor releases the crowd with walk and no stock (4.7914ms)
+✔ toggling an Attractor never spends another assignment or refunds stock (4.0618ms)
+✔ early Basher approaches and cuts a wall forty pixels ahead using one skill (266.0091ms)
+✔ Basher approach expires in open air and still respects steel and cliffs (18.9024ms)
+✔ a completed tunnel stops bashing rather than approaching another distant wall (4.074ms)
+✔ Blocker toggles an existing blocker back to walking without spending stock (225.6716ms)
+✔ the final blocker can be released with zero stock and finish the level (169.7388ms)
+✔ an exhausted Blocker tool cannot assign a new blocker (4.2123ms)
+✔ released blocker follows redirected crowd -1 using walk (3.9443ms)
+✔ released blocker follows redirected crowd -1 using block (3.6243ms)
+✔ released blocker follows redirected crowd 1 using walk (3.4728ms)
+✔ released blocker follows redirected crowd 1 using block (2.7314ms)
+✔ blocking again clears direction remembered from a previous job (3.2372ms)
+✖ 100 active saved identities form ten ten-level chapters (3.4622ms)
+✔ chapter boundaries unlock the next two displayed maps, not the next save IDs (0.9509ms)
+✔ completed maps remain replayable after moving to a later chapter (0.1739ms)
+✔ new game resets old results while preserving player identity (2.0354ms)
+✔ withdrawn sweet maps cannot unlock or interrupt the active campaign (0.403ms)
+✔ Level 1: The Hollow Oak has a 20/20 solution within its skill budget (242.875ms)
+✔ Level 1: recorded solution replays exactly (48.2767ms)
+✔ Level 2: Woodland Crossing has a 20/20 solution within its skill budget (166.1186ms)
+✔ Level 2: recorded solution replays exactly (68.9276ms)
+✔ Level 3: The Hidden Hollow has a 20/20 solution within its skill budget (94.1098ms)
+✔ Level 3: recorded solution replays exactly (54.2149ms)
+✔ Level 4: The Old Sawmill has a 20/20 solution within its skill budget (154.6892ms)
+✔ Level 4: recorded solution replays exactly (124.3903ms)
+✔ Level 5: Treetop Trail has a 20/20 solution within its skill budget (102.6193ms)
+✔ Level 5: recorded solution replays exactly (71.3595ms)
+✔ Level 6: The Ant Architects has a 20/20 solution within its skill budget (155.9848ms)
+✔ Level 6: recorded solution replays exactly (211.4105ms)
+✔ Level 7: A Shell of a Journey has a 20/20 solution within its skill budget (65.7616ms)
+✔ Level 7: recorded solution replays exactly (83.3618ms)
+✔ Level 8: Honey, I Shrunk the Lemmings has a 20/20 solution within its skill budget (56.756ms)
+✔ Level 8: recorded solution replays exactly (71.4713ms)
+✔ Level 9: Feather Your Nest has a 20/20 solution within its skill budget (35.1569ms)
+✔ Level 9: recorded solution replays exactly (49.8568ms)
+✔ Level 10: The Walnut Locksmith has a 20/20 solution within its skill budget (42.3665ms)
+✔ Level 10: recorded solution replays exactly (61.9235ms)
+✔ Level 11: The Split Glacier has a 20/20 solution within its skill budget (353.6978ms)
+✔ Level 11: recorded solution replays exactly (213.9268ms)
+✔ Level 12: Stairway to the Summit has a 20/20 solution within its skill budget (250.3173ms)
+✔ Level 12: recorded solution replays exactly (194.1389ms)
+✔ Level 13: The Frozen Arch has a 20/20 solution within its skill budget (144.6014ms)
+✔ Level 13: recorded solution replays exactly (128.0308ms)
+✔ Level 14: Across the Avalanche Bowl has a 20/20 solution within its skill budget (350.784ms)
+✔ Level 14: recorded solution replays exactly (228.0762ms)
+✔ Level 15: Inside the Iceberg has a 20/20 solution within its skill budget (497.0707ms)
+✔ Level 15: recorded solution replays exactly (429.5885ms)
+✔ Level 16: Into the Caldera has a 20/20 solution within its skill budget (244.034ms)
+✔ Level 16: recorded solution replays exactly (274.9403ms)
+✔ Level 17: Basalt Rendezvous has a 20/20 solution within its skill budget (180.0977ms)
+✔ Level 17: recorded solution replays exactly (214.2431ms)
+✔ Level 18: The Magma Circuit has a 20/20 solution within its skill budget (1644.2134ms)
+✔ Level 18: recorded solution replays exactly (2897.541ms)
+✔ Level 19: Three Crater Crossing has a 20/20 solution within its skill budget (442.5375ms)
+✔ Level 19: recorded solution replays exactly (614.2664ms)
+✔ Level 20: Last Lemming from the Furnace has a 20/20 solution within its skill budget (370.3059ms)
+✔ Level 20: recorded solution replays exactly (392.3677ms)
+✔ Level 21: The Badger Burrow has a 20/20 solution within its skill budget (488.6335ms)
+✔ Level 21: recorded solution replays exactly (490.136ms)
+✔ Level 22: Acorn Staircase has a 20/20 solution within its skill budget (393.8129ms)
+✔ Level 22: recorded solution replays exactly (331.8622ms)
+✔ Level 23: Heartwood Hollow has a 20/20 solution within its skill budget (795.7755ms)
+✔ Level 23: recorded solution replays exactly (900.6982ms)
+✔ Level 24: The Root Cellar has a 20/20 solution within its skill budget (423.7675ms)
+✔ Level 24: recorded solution replays exactly (145.5159ms)
+✔ Level 25: Moonlit Canopy has a 20/20 solution within its skill budget (830.4527ms)
+✔ Level 25: recorded solution replays exactly (502.4011ms)
+✔ Level 26: Making a Mountain of a Molehill has a 20/20 solution within its skill budget (39.8702ms)
+✔ Level 26: recorded solution replays exactly (50.1478ms)
+✔ Level 27: Silk Road has a 20/20 solution within its skill budget (173.993ms)
+✔ Level 27: recorded solution replays exactly (262.9104ms)
+✔ Level 28: The Chrysalis Crossing has a 20/20 solution within its skill budget (53.6881ms)
+✔ Level 28: recorded solution replays exactly (46.3256ms)
+✔ Level 29: Beetle Backroad has a 20/20 solution within its skill budget (52.762ms)
+✔ Level 29: recorded solution replays exactly (63.6184ms)
+✔ Level 30: Do Not Wake the Hedgehog has a 20/20 solution within its skill budget (319.2833ms)
+✔ Level 30: recorded solution replays exactly (450.646ms)
+✔ Level 31: Snowshoe Switchback has a 20/20 solution within its skill budget (842.8073ms)
+✔ Level 31: recorded solution replays exactly (896.4828ms)
+✔ Level 32: The Blue Ice Cathedral has a 20/20 solution within its skill budget (1194.2078ms)
+✔ Level 32: recorded solution replays exactly (859.6767ms)
+✔ Level 33: Cornice Country has a 20/20 solution within its skill budget (454.2158ms)
+✔ Level 33: recorded solution replays exactly (504.149ms)
+✔ Level 34: The Hidden Summit has a 20/20 solution within its skill budget (810.7846ms)
+✔ Level 34: recorded solution replays exactly (1015.571ms)
+✔ Level 35: Glacier Loop has a 20/20 solution within its skill budget (769.4673ms)
+✔ Level 35: recorded solution replays exactly (825.7552ms)
+✔ Level 36: The Cinder Crossing has a 20/20 solution within its skill budget (673.3965ms)
+✔ Level 36: recorded solution replays exactly (678.3129ms)
+✔ Level 37: Obsidian Labyrinth has a 20/20 solution within its skill budget (790.5088ms)
+✔ Level 37: recorded solution replays exactly (763.5958ms)
+✔ Level 38: The Ashfall Chute has a 20/20 solution within its skill budget (412.5615ms)
+✔ Level 38: recorded solution replays exactly (495.8264ms)
+✔ Level 39: Up the Chimney has a 20/20 solution within its skill budget (657.5394ms)
+✔ Level 39: recorded solution replays exactly (698.2697ms)
+✔ Level 40: Escape from Emberjaw has a 20/20 solution within its skill budget (628.6979ms)
+✔ Level 40: recorded solution replays exactly (775.0283ms)
+✔ Level 41: The Refresher Ravine has a 20/20 solution within its skill budget (149.7981ms)
+✔ Level 41: recorded solution replays exactly (349.4052ms)
+✔ Level 42: Double Dip Depths has a 20/20 solution within its skill budget (356.3039ms)
+✔ Level 42: recorded solution replays exactly (589.6778ms)
+✔ Level 43: Drumstick Downfall has a 20/20 solution within its skill budget (171.5785ms)
+✔ Level 43: recorded solution replays exactly (327.1653ms)
+✔ Level 44: Love Hearts High Road has a 20/20 solution within its skill budget (384.1765ms)
+✔ Level 44: recorded solution replays exactly (510.6822ms)
+✔ Level 45: The Pick n Mix Marathon has a 20/20 solution within its skill budget (192.2177ms)
+✔ Level 45: recorded solution replays exactly (379.5714ms)
+✔ Level 46: The Drumstick Detour has a 20/20 solution within its skill budget (175.1712ms)
+✔ Level 46: recorded solution replays exactly (186.9042ms)
+✔ Level 47: Watch Your Step has a 20/20 solution within its skill budget (123.4845ms)
+✔ Level 47: recorded solution replays exactly (130.1407ms)
+✔ Level 48: Sherbet Underground has a 20/20 solution within its skill budget (75.1761ms)
+✔ Level 48: recorded solution replays exactly (83.6249ms)
+✔ Level 49: Lollipop Lookout has a 20/20 solution within its skill budget (37.0649ms)
+✔ Level 49: recorded solution replays exactly (50.0942ms)
+✔ Level 50: The Custard Switchback has a 20/20 solution within its skill budget (157.1934ms)
+✔ Level 50: recorded solution replays exactly (194.7552ms)
+✔ Level 51: Honeycomb Hollow has a 20/20 solution within its skill budget (47.8167ms)
+✔ Level 51: recorded solution replays exactly (74.5879ms)
+✔ Level 52: Ribbonfall Ravine has a 20/20 solution within its skill budget (54.8232ms)
+✔ Level 52: recorded solution replays exactly (88.0846ms)
+✔ Level 53: Waferworks has a 20/20 solution within its skill budget (34.1773ms)
+✔ Level 53: recorded solution replays exactly (35.2398ms)
+✔ Level 54: Gummy Grotto has a 20/20 solution within its skill budget (96.9923ms)
+✔ Level 54: recorded solution replays exactly (198.2698ms)
+✔ Level 55: Meringue Summit has a 20/20 solution within its skill budget (24.6377ms)
+✔ Level 55: recorded solution replays exactly (45.8407ms)
+✔ Level 56: Liquorice Lock has a 20/20 solution within its skill budget (43.6893ms)
+✔ Level 56: recorded solution replays exactly (87.9552ms)
+✔ Level 57: Bonbon Borough has a 20/20 solution within its skill budget (47.6566ms)
+✔ Level 57: recorded solution replays exactly (54.5814ms)
+✔ Level 58: Peppermint Aqueduct has a 20/20 solution within its skill budget (35.1956ms)
+✔ Level 58: recorded solution replays exactly (42.6123ms)
+✔ Level 59: Macaron Switchback has a 20/20 solution within its skill budget (50.8689ms)
+✔ Level 59: recorded solution replays exactly (104.6385ms)
+✔ Level 60: Sugar Cathedral has a 20/20 solution within its skill budget (42.5863ms)
+✔ Level 60: recorded solution replays exactly (136.1258ms)
+✔ Level 61: Pinball Panic has a 20/20 solution within its skill budget (48.6618ms)
+✔ Level 61: recorded solution replays exactly (50.707ms)
+✔ Level 62: Headphone Highway has a 20/20 solution within its skill budget (39.209ms)
+✔ Level 62: recorded solution replays exactly (52.1696ms)
+✔ Level 63: Cassette Canyon has a 20/20 solution within its skill budget (20.7513ms)
+✔ Level 63: recorded solution replays exactly (29.4327ms)
+✔ Level 64: Synth Summit has a 20/20 solution within its skill budget (23.3135ms)
+✔ Level 64: recorded solution replays exactly (34.7367ms)
+✔ Level 65: Joystick Junction has a 20/20 solution within its skill budget (19.4086ms)
+✔ Level 65: recorded solution replays exactly (26.0731ms)
+✔ Level 66: Laser Harp has a 20/20 solution within its skill budget (37.7773ms)
+✔ Level 66: recorded solution replays exactly (56.2786ms)
+✔ Level 67: Turntable Terrace has a 20/20 solution within its skill budget (29.7668ms)
+✔ Level 67: recorded solution replays exactly (50.0385ms)
+✔ Level 68: Neon Raceway has a 20/20 solution within its skill budget (55.4171ms)
+✔ Level 68: recorded solution replays exactly (45.6943ms)
+✔ Level 69: Inside the Cabinet has a 20/20 solution within its skill budget (22.1152ms)
+✔ Level 69: recorded solution replays exactly (35.1414ms)
+✔ Level 70: Fibre-optic Crown has a 20/20 solution within its skill budget (66.7093ms)
+✔ Level 70: recorded solution replays exactly (117.7978ms)
+✔ Level 71: Slingshot Salvage has a 20/20 solution within its skill budget (15.9922ms)
+✔ Level 71: recorded solution replays exactly (23.0005ms)
+✔ Level 72: Comet Corkscrew has a 20/20 solution within its skill budget (57.581ms)
+✔ Level 72: recorded solution replays exactly (96.5912ms)
+✔ Level 73: Lunar Lander has a 20/20 solution within its skill budget (18.1372ms)
+✔ Level 73: recorded solution replays exactly (40.8566ms)
+✔ Level 74: Asteroid Foundry has a 20/20 solution within its skill budget (22.4522ms)
+✔ Level 74: recorded solution replays exactly (36.7285ms)
+✔ Level 75: Rocket Graveyard has a 20/20 solution within its skill budget (10.4549ms)
+✔ Level 75: recorded solution replays exactly (19.3946ms)
+✔ Level 76: Satellite Sling has a 20/20 solution within its skill budget (29.3965ms)
+✔ Level 76: recorded solution replays exactly (49.5571ms)
+✔ Level 77: Meteor Mail has a 20/20 solution within its skill budget (16.7735ms)
+✔ Level 77: recorded solution replays exactly (24.4938ms)
+✔ Level 78: Frozen Relay has a 20/20 solution within its skill budget (71.813ms)
+✔ Level 78: recorded solution replays exactly (105.022ms)
+✔ Level 79: Saturn Within has a 20/20 solution within its skill budget (51.326ms)
+✔ Level 79: recorded solution replays exactly (79.5602ms)
+✔ Level 80: Observatory Ascent has a 20/20 solution within its skill budget (120.9245ms)
+✔ Level 80: recorded solution replays exactly (229.4315ms)
+✔ Level 81: Takeaway Tangle has a 20/20 solution within its skill budget (26.3095ms)
+✔ Level 81: recorded solution replays exactly (43.2625ms)
+✔ Level 82: Breakfast Breakout has a 20/20 solution within its skill budget (29.681ms)
+✔ Level 82: recorded solution replays exactly (50.1136ms)
+✔ Level 83: Sushi Express has a 20/20 solution within its skill budget (18.4225ms)
+✔ Level 83: recorded solution replays exactly (29.0673ms)
+✔ Level 84: Taco Gorge has a 20/20 solution within its skill budget (21.0054ms)
+✔ Level 84: recorded solution replays exactly (24.8968ms)
+✔ Level 85: Pretzel Pass has a 20/20 solution within its skill budget (37.4693ms)
+✔ Level 85: recorded solution replays exactly (52.9299ms)
+✔ Level 86: Noodle Nest has a 20/20 solution within its skill budget (78.5681ms)
+✔ Level 86: recorded solution replays exactly (174.9607ms)
+✔ Level 87: Waffle Works has a 20/20 solution within its skill budget (20.2189ms)
+✔ Level 87: recorded solution replays exactly (33.2535ms)
+✔ Level 88: Melon Drop has a 20/20 solution within its skill budget (20.3829ms)
+✔ Level 88: recorded solution replays exactly (30.8317ms)
+✔ Level 89: Croissant Cavern has a 20/20 solution within its skill budget (37.9758ms)
+✔ Level 89: recorded solution replays exactly (60.8489ms)
+✔ Level 90: Cheese Fortress has a 20/20 solution within its skill budget (116.5141ms)
+✔ Level 90: recorded solution replays exactly (217.7221ms)
+✔ Level 91: Cup Final has a 20/20 solution within its skill budget (25.0547ms)
+✔ Level 91: recorded solution replays exactly (39.2563ms)
+✔ Level 92: Centre Court has a 20/20 solution within its skill budget (38.2637ms)
+✔ Level 92: recorded solution replays exactly (63.9034ms)
+✔ Level 93: Skatepark Switchback has a 20/20 solution within its skill budget (34.7454ms)
+✔ Level 93: recorded solution replays exactly (54.9398ms)
+✔ Level 94: Cricket Crease has a 20/20 solution within its skill budget (7.0353ms)
+✔ Level 94: recorded solution replays exactly (8.7738ms)
+✔ Level 95: Bowling Alley has a 20/20 solution within its skill budget (16.0845ms)
+✔ Level 95: recorded solution replays exactly (22.0396ms)
+✔ Level 96: Rugby Run has a 20/20 solution within its skill budget (30.0023ms)
+✔ Level 96: recorded solution replays exactly (52.0008ms)
+✔ Level 97: Climbing Club has a 20/20 solution within its skill budget (49.0654ms)
+✔ Level 97: recorded solution replays exactly (75.6449ms)
+✔ Level 98: Poolside Plunge has a 20/20 solution within its skill budget (24.4168ms)
+✔ Level 98: recorded solution replays exactly (41.3337ms)
+✔ Level 99: Golf Gully has a 20/20 solution within its skill budget (20.4357ms)
+✔ Level 99: recorded solution replays exactly (25.3016ms)
+✔ Level 100: Velodrome Vault has a 20/20 solution within its skill budget (25.4442ms)
+✔ Level 100: recorded solution replays exactly (43.093ms)
+✔ Level 101: Backbone Bridge has a 20/20 solution within its skill budget (46.6797ms)
+✔ Level 101: recorded solution replays exactly (74.7652ms)
+✔ Level 102: The Eggscape has a 20/20 solution within its skill budget (36.0888ms)
+✔ Level 102: recorded solution replays exactly (65.4875ms)
+✔ Level 103: Amber Falls has a 20/20 solution within its skill budget (30.5265ms)
+✔ Level 103: recorded solution replays exactly (42.9258ms)
+✔ Level 104: Triceratops Trail has a 20/20 solution within its skill budget (34.6367ms)
+✔ Level 104: recorded solution replays exactly (56.9811ms)
+✔ Level 105: Stegosaur Steps has a 20/20 solution within its skill budget (12.4287ms)
+✔ Level 105: recorded solution replays exactly (15.123ms)
+✔ Level 106: Pterosaur Perch has a 20/20 solution within its skill budget (20.7622ms)
+✔ Level 106: recorded solution replays exactly (33.1966ms)
+✔ Level 107: Footprint Hollow has a 20/20 solution within its skill budget (15.3526ms)
+✔ Level 107: recorded solution replays exactly (23.5514ms)
+✔ Level 108: Root of the Rex has a 20/20 solution within its skill budget (65.2441ms)
+✔ Level 108: recorded solution replays exactly (108.9466ms)
+✔ Level 109: Volcanic Nursery has a 20/20 solution within its skill budget (54.5332ms)
+✔ Level 109: recorded solution replays exactly (87.0853ms)
+✔ Level 110: Brontosaurus Bend has a 20/20 solution within its skill budget (23.731ms)
+✔ Level 110: recorded solution replays exactly (40.0215ms)
+✔ switching levels resets terrain, stock, direction and rescue target (67.7011ms)
+✔ skills unavailable on a map cannot be spent (2.0156ms)
+✔ all campaign soundtrack files contain audible, unclipped stereo PCM (1551.4452ms)
+✖ winning campaign routes use every available command, including the optional demolition route (8467.9494ms)
+✖ each named chapter has ten matching landscapes and hazards (5.2994ms)
+✖ the swimming puzzle belongs to the beach, while mountain levels have snow (0.5443ms)
+✔ sliding, splashing and deaths each dispatch the right sound once (1.8262ms)
+✔ cloud only syncs the account linked to the active profile (0.6427ms)
+✔ cloud response merges new local results written while request was pending (2.8681ms)
+✔ Pinball Panic: full rescue, useful tools and reproducible three-star route (95.3336ms)
+✔ Pinball Panic: real obstacles and safe supported doors (115.6923ms)
+✔ Headphone Highway: full rescue, useful tools and reproducible three-star route (117.2815ms)
+✔ Headphone Highway: real obstacles and safe supported doors (200.4629ms)
+✔ Cassette Canyon: full rescue, useful tools and reproducible three-star route (81.1063ms)
+✔ Cassette Canyon: real obstacles and safe supported doors (111.893ms)
+✔ Synth Summit: full rescue, useful tools and reproducible three-star route (34.656ms)
+✔ Synth Summit: real obstacles and safe supported doors (101.1162ms)
+✔ Joystick Junction: full rescue, useful tools and reproducible three-star route (25.9482ms)
+✔ Joystick Junction: real obstacles and safe supported doors (39.3672ms)
+✔ Laser Harp: full rescue, useful tools and reproducible three-star route (58.2374ms)
+✔ Laser Harp: real obstacles and safe supported doors (19.7203ms)
+✔ Turntable Terrace: full rescue, useful tools and reproducible three-star route (85.9508ms)
+✔ Turntable Terrace: real obstacles and safe supported doors (129.6476ms)
+✔ Neon Raceway: full rescue, useful tools and reproducible three-star route (55.1135ms)
+✔ Neon Raceway: real obstacles and safe supported doors (130.1066ms)
+✔ Inside the Cabinet: full rescue, useful tools and reproducible three-star route (75.6952ms)
+✔ Inside the Cabinet: real obstacles and safe supported doors (116.5513ms)
+✔ Fibre-optic Crown: full rescue, useful tools and reproducible three-star route (150.7371ms)
+✔ Fibre-optic Crown: real obstacles and safe supported doors (204.2996ms)
+✔ Slingshot Salvage: full rescue, useful tools and reproducible three-star route (25.7411ms)
+✔ Slingshot Salvage: real obstacles and safe supported doors (70.9556ms)
+✔ Comet Corkscrew: full rescue, useful tools and reproducible three-star route (81.4852ms)
+✔ Comet Corkscrew: real obstacles and safe supported doors (139.6185ms)
+✔ Lunar Lander: full rescue, useful tools and reproducible three-star route (26.2991ms)
+✔ Lunar Lander: real obstacles and safe supported doors (77.9507ms)
+✔ Asteroid Foundry: full rescue, useful tools and reproducible three-star route (31.99ms)
+✔ Asteroid Foundry: real obstacles and safe supported doors (80.9876ms)
+✔ Rocket Graveyard: full rescue, useful tools and reproducible three-star route (16.5985ms)
+✔ Rocket Graveyard: real obstacles and safe supported doors (34.0118ms)
+✔ Satellite Sling: full rescue, useful tools and reproducible three-star route (43.9377ms)
+✔ Satellite Sling: real obstacles and safe supported doors (124.5184ms)
+✔ Meteor Mail: full rescue, useful tools and reproducible three-star route (23.137ms)
+✔ Meteor Mail: real obstacles and safe supported doors (58.326ms)
+✔ Frozen Relay: full rescue, useful tools and reproducible three-star route (81.8758ms)
+✔ Frozen Relay: real obstacles and safe supported doors (207.3863ms)
+✔ Saturn Within: full rescue, useful tools and reproducible three-star route (139.3985ms)
+✔ Saturn Within: real obstacles and safe supported doors (203.2003ms)
+✔ Observatory Ascent: full rescue, useful tools and reproducible three-star route (265.6265ms)
+✔ Observatory Ascent: real obstacles and safe supported doors (348.7262ms)
+✔ Takeaway Tangle: full rescue, useful tools and reproducible three-star route (58.2012ms)
+✔ Takeaway Tangle: real obstacles and safe supported doors (146.3667ms)
+✔ Breakfast Breakout: full rescue, useful tools and reproducible three-star route (70.928ms)
+✔ Breakfast Breakout: real obstacles and safe supported doors (213.6267ms)
+✔ Sushi Express: full rescue, useful tools and reproducible three-star route (45.5067ms)
+✔ Sushi Express: real obstacles and safe supported doors (106.9933ms)
+✔ Taco Gorge: full rescue, useful tools and reproducible three-star route (40.9869ms)
+✔ Taco Gorge: real obstacles and safe supported doors (111.5429ms)
+✔ Pretzel Pass: full rescue, useful tools and reproducible three-star route (81.3068ms)
+✔ Pretzel Pass: real obstacles and safe supported doors (93.5661ms)
+✔ Noodle Nest: full rescue, useful tools and reproducible three-star route (233.9392ms)
+✔ Noodle Nest: real obstacles and safe supported doors (269.6017ms)
+✔ Waffle Works: full rescue, useful tools and reproducible three-star route (58.6007ms)
+✔ Waffle Works: real obstacles and safe supported doors (169.0586ms)
+✔ Melon Drop: full rescue, useful tools and reproducible three-star route (55.5671ms)
+✔ Melon Drop: real obstacles and safe supported doors (161.6444ms)
+✔ Croissant Cavern: full rescue, useful tools and reproducible three-star route (132.9965ms)
+✔ Croissant Cavern: real obstacles and safe supported doors (218.1463ms)
+✔ Cheese Fortress: full rescue, useful tools and reproducible three-star route (284.2303ms)
+✔ Cheese Fortress: real obstacles and safe supported doors (381.1351ms)
+✔ Cup Final: full rescue, useful tools and reproducible three-star route (57.8506ms)
+✔ Cup Final: real obstacles and safe supported doors (166.5478ms)
+✔ Centre Court: full rescue, useful tools and reproducible three-star route (123.2962ms)
+✔ Centre Court: real obstacles and safe supported doors (240.5548ms)
+✔ Skatepark Switchback: full rescue, useful tools and reproducible three-star route (151.8878ms)
+✔ Skatepark Switchback: real obstacles and safe supported doors (257.2526ms)
+✔ Cricket Crease: full rescue, useful tools and reproducible three-star route (20.6203ms)
+✔ Cricket Crease: real obstacles and safe supported doors (180.0165ms)
+✔ Bowling Alley: full rescue, useful tools and reproducible three-star route (42.4926ms)
+✔ Bowling Alley: real obstacles and safe supported doors (99.5937ms)
+✔ Rugby Run: full rescue, useful tools and reproducible three-star route (102.5555ms)
+✔ Rugby Run: real obstacles and safe supported doors (246.049ms)
+✔ Climbing Club: full rescue, useful tools and reproducible three-star route (171.6431ms)
+✔ Climbing Club: real obstacles and safe supported doors (227.3858ms)
+✔ Poolside Plunge: full rescue, useful tools and reproducible three-star route (89.3951ms)
+✔ Poolside Plunge: real obstacles and safe supported doors (214.7388ms)
+✔ Golf Gully: full rescue, useful tools and reproducible three-star route (53.9419ms)
+✔ Golf Gully: real obstacles and safe supported doors (136.6715ms)
+✔ Velodrome Vault: full rescue, useful tools and reproducible three-star route (66.7353ms)
+✔ Velodrome Vault: real obstacles and safe supported doors (349.3105ms)
+✔ Backbone Bridge: full rescue, useful tools and reproducible three-star route (144.2783ms)
+✔ Backbone Bridge: real obstacles and safe supported doors (190.0746ms)
+✔ The Eggscape: full rescue, useful tools and reproducible three-star route (118.0894ms)
+✔ The Eggscape: real obstacles and safe supported doors (290.6259ms)
+✔ Amber Falls: full rescue, useful tools and reproducible three-star route (97.6654ms)
+✔ Amber Falls: real obstacles and safe supported doors (240.8668ms)
+✔ Triceratops Trail: full rescue, useful tools and reproducible three-star route (116.383ms)
+✔ Triceratops Trail: real obstacles and safe supported doors (191.71ms)
+✔ Stegosaur Steps: full rescue, useful tools and reproducible three-star route (48.1893ms)
+✔ Stegosaur Steps: real obstacles and safe supported doors (68.0454ms)
+✔ Pterosaur Perch: full rescue, useful tools and reproducible three-star route (89.9147ms)
+✔ Pterosaur Perch: real obstacles and safe supported doors (265.7192ms)
+✔ Footprint Hollow: full rescue, useful tools and reproducible three-star route (63.6995ms)
+✔ Footprint Hollow: real obstacles and safe supported doors (184.3041ms)
+✔ Root of the Rex: full rescue, useful tools and reproducible three-star route (201.3239ms)
+✔ Root of the Rex: real obstacles and safe supported doors (276.731ms)
+✔ Volcanic Nursery: full rescue, useful tools and reproducible three-star route (154.3481ms)
+✔ Volcanic Nursery: real obstacles and safe supported doors (184.6847ms)
+✔ Brontosaurus Bend: full rescue, useful tools and reproducible three-star route (97.6894ms)
+✔ Brontosaurus Bend: real obstacles and safe supported doors (320.5384ms)
+✔ all fifty expansion maps have distinct collision landscapes and five complete chapters (39.8696ms)
+✔ ten clearly labelled chapters contain ten maps each (1.3699ms)
+✔ remaining expedition maps require combinations of skills and extend below the viewport (0.4743ms)
+✔ tall world collision and hazard boundaries use the full map height (557.4201ms)
+✔ a lemming landing directly on a blocker cannot slip past (7.2984ms)
+✔ expedition difficulty rises through five core tools and longer action sequences (0.3913ms)
+✔ expedition roofed exits cannot be reached by dropping or digging in from above (201.9269ms)
+✖ steep dunes allow a 75 percent ascent then slide facing downhill (18.6116ms)
+✖ birds are rejected below terrain, outside the sky and below entrances (0.7518ms)
+✔ the first level can rescue all 20 with one of each skill (268.9184ms)
+✔ a recorded solution replays deterministically (55.0562ms)
+✔ doing nothing loses the level rather than walking across the gap (25.3345ms)
+✔ invalid assignments do not consume inventory (6.2853ms)
+✔ hard stone is immutable and cannot be dug (4.7303ms)
+✔ restart restores both terrain and counters (48.009ms)
+✔ blockers turn an approaching walker and Walker releases them (3.9388ms)
+✔ a dangerous fall is fatal, a short fall is safe (8.6315ms)
+✔ entrance doors start closed and remain open throughout release (1.427ms)
+✔ doors close only after the last lemming clears them (0.2548ms)
+✔ spawn timing resets with a fresh level (287.2278ms)
+✔ every campaign exit supports both outer feet across its entire base (7148.7372ms)
+✔ rescue count and victory wait for the complete portal animation (340.7574ms)
+✔ lemmings turn and approach the doorway from either direction (172.8021ms)
+✔ overlapping arrivals count once each and cannot receive new jobs (6.0034ms)
+✔ restart clears unfinished exit animations (29.327ms)
+✖ 25 new campaign maps preserve existing IDs and form five coherent chapters (10.4748ms)
+✔ every new chapter has a majority-terrain map before any construction (5871.5978ms)
+✔ all new maps need intervention rather than rescuing themselves (11820.2168ms)
+✔ new-level stars and current level survive profile and cloud merges (2.2642ms)
+✔ fatal ground impact records one splat exactly on the landing floor (297.3316ms)
+✔ safe drops and parachute landings have no blood or impact event (12.5662ms)
+✔ water death triggers the kill effect (4.3381ms)
+✔ lava death triggers the kill effect (8.7903ms)
+✔ void death triggers the kill effect (5.3703ms)
+✔ sand death triggers the kill effect (5.4519ms)
+✔ syrup death triggers the kill effect (5.6564ms)
+✔ crusher death triggers exactly one kill effect (4.6191ms)
+✔ laser death triggers exactly one kill effect (3.7165ms)
+✔ explosion and off-map deaths trigger visible kill effects (10.2457ms)
+✔ successful rescues never trigger the kill effect (4.8327ms)
+✔ drowning delays the loss and level result, and cannot receive skills (4.9462ms)
+✔ sharks appear for some water deaths and never target swimmers (9.5535ms)
+✔ only one shark can chase a group of drowning lemmings at once (7.1002ms)
+✔ lava basin 35: fitted containment and solvable crossing (876.2392ms)
+✔ lava basin 36: fitted containment and solvable crossing (1214.7507ms)
+✔ lava basin 37: fitted containment and solvable crossing (654.9252ms)
+✔ lava basin 38: fitted containment and solvable crossing (928.0516ms)
+✔ lava contact kills with the shared effect, while a bridge and nearby bank remain safe (5.8889ms)
+✔ the hundred active campaign and archived review demonstrations rescue every lemming within their target time (21443.2967ms)
+✔ terrain shaping preserves every hard pixel and only adds excavatable ground above hazards (1449.0753ms)
+✔ the new game starts empty instead of importing legacy progress (5.4818ms)
+✔ cloud merge retains best stars, rescues and fastest perfect time (1.1094ms)
+✔ accounts cannot be rebound or shared by different local players (1.0051ms)
+✔ malformed remote results are discarded (0.6885ms)
+✔ perfect rescues and saved counts use each level total (2.4936ms)
+✔ new-game reset persists once and rejects old cloud progress (4.7342ms)
+✔ at least five bottom entries climb toward a higher exit (2.3617ms)
+✔ portal pairs lead to their own destination without counting a rescue (273.7682ms)
+✔ lava floor kills a short-falling lemming and produces the death effect (79.8925ms)
+✔ higher rockets keep their original side and arrivals are temporary (242.2206ms)
+✔ stars open at most the next two levels and only earlier stars count (1.4683ms)
+✔ three stars require completion, a perfect rescue and strictly under target time (0.3351ms)
+✔ old progress migrates without inventing a timed star (0.4785ms)
+✔ gold stars require a completed 20/20 rescue with zero losses (0.2523ms)
+✔ missing the target does not interrupt remaining lemmings (258.6098ms)
+✖ redesigned puzzles require a fresh perfect rescue while earlier unlocks remain (1.2678ms)
+✔ micro levels award full stars for their own total, with the same time rule (0.2624ms)
+✖ ten bespoke puzzles have distinct inventories and puzzle identities (2.3217ms)
+✖ switches change actual gate and bridge collision, and restart restores both (19.1797ms)
+✖ rescue pole stays locked until the lower switch is reached (11.8224ms)
+✔ multiple entrances distribute exactly twenty lemmings in a repeatable sequence (302.0347ms)
+✔ one-way masonry resists excavation from the wrong side (22.3963ms)
+✖ Level 6 specialist obstacle cannot be solved by omitting stack (0.9553ms)
+✔ Level 7 specialist obstacle cannot be solved by omitting bash (33.2069ms)
+✖ Level 10 specialist obstacle cannot be solved by omitting float (0.842ms)
+✔ Level 9 specialist obstacle cannot be solved by omitting swim (19.4841ms)
+✔ Level 16 specialist obstacle cannot be solved by omitting jump (1230.1113ms)
+✔ Level 17 specialist obstacle cannot be solved by omitting climb (2164.9534ms)
+✔ Level 19 specialist obstacle cannot be solved by omitting bash (6965.9603ms)
+✔ Level 20 specialist obstacle cannot be solved by omitting platform (413.0919ms)
+✔ Honeycomb Hollow: complete rescue, replay, useful skills and three-star target (111.1939ms)
+✔ Honeycomb Hollow: meaningful obstacles and prototype doorway alignment (112.0264ms)
+✔ Ribbonfall Ravine: complete rescue, replay, useful skills and three-star target (159.6808ms)
+✔ Ribbonfall Ravine: meaningful obstacles and prototype doorway alignment (17.613ms)
+✔ Waferworks: complete rescue, replay, useful skills and three-star target (133.1672ms)
+✔ Waferworks: meaningful obstacles and prototype doorway alignment (36.6483ms)
+✔ Gummy Grotto: complete rescue, replay, useful skills and three-star target (258.1931ms)
+✔ Gummy Grotto: meaningful obstacles and prototype doorway alignment (295.5817ms)
+✔ Meringue Summit: complete rescue, replay, useful skills and three-star target (75.5265ms)
+✔ Meringue Summit: meaningful obstacles and prototype doorway alignment (138.8067ms)
+✔ Liquorice Lock: complete rescue, replay, useful skills and three-star target (208.2074ms)
+✔ Liquorice Lock: meaningful obstacles and prototype doorway alignment (132.7524ms)
+✔ Bonbon Borough: complete rescue, replay, useful skills and three-star target (45.99ms)
+✔ Bonbon Borough: meaningful obstacles and prototype doorway alignment (121.8009ms)
+✔ Peppermint Aqueduct: complete rescue, replay, useful skills and three-star target (81.4875ms)
+✔ Peppermint Aqueduct: meaningful obstacles and prototype doorway alignment (128.8546ms)
+✔ Macaron Switchback: complete rescue, replay, useful skills and three-star target (89.1724ms)
+✔ Macaron Switchback: meaningful obstacles and prototype doorway alignment (9.3659ms)
+✔ Sugar Cathedral: complete rescue, replay, useful skills and three-star target (127.7005ms)
+✔ Sugar Cathedral: meaningful obstacles and prototype doorway alignment (8.8748ms)
+✔ new sweet saves do not inherit stars from the withdrawn sweets (0.6519ms)
+✔ the oversized chew is real terrain a basher can tunnel through (26.9452ms)
+✔ a climber can scale the Drumstick and stand on its top (8.479ms)
+✔ a scout can reach the exit using the supplied bashing and building budget (18.5994ms)
+✔ the candy necklace forms a walkable solid crossing (9.1819ms)
+✔ all five mountain maps contain physical uneven snow terrain (1897.1682ms)
+✔ a walker climbs a snowbank and returns safely to its original ledge (36.2872ms)
+✔ soft snowbank crests can be excavated while original hard supports remain hard (69.6346ms)
+✔ each campaign chapter includes a majority-terrain adventure (9696.8573ms)
+✔ Lava Land replaces all ten circus maps with dangerous lava and no circus props (2.2627ms)
+✔ scenery cannot sit inside overlapping terrain or on excavated ground (376.9304ms)
+✔ balloons keep five stable sky positions throughout every circus level (0.381ms)
+✔ a clear trunk cannot hide a canopy intersecting an adjacent wall (1.3765ms)
+✔ every authored waterfall lands in unobstructed level water (7013.3435ms)
+✔ waterfalls remain continuous to the bottom of taller maps (2.1426ms)
+✔ level three has no waterfall scenery (0.2342ms)
+ℹ tests 481
+ℹ suites 0
+ℹ pass 468
+ℹ fail 13
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 60647.7157
+
+✖ failing tests:
+
+test at tests\campaign-order.test.js:7:1
+✖ 100 active saved identities form ten ten-level chapters (3.4622ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      [
+        'woodland',
+        'Easy'
+      ],
+      [
+  +     'creature',
+  -     'beach',
+        'Medium'
+      ],
+      [
+        'alpine',
+        'Medium'
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/campaign-order.test.js:9:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ [ 'woodland', 'Easy' ], [ 'creature', 'Medium' ], [ 'alpine', 'Medium' ], [ 'candy', 'Hard' ], [ 'volcano', 'Extreme' ], [ 'station', 'Hard' ], [ 'space', 'Hard' ], [ 'candy', 'Medium' ], [ 'sports', 'Hard' ], [ 'prehistoric', 'Extreme' ] ],
+    expected: [ [ 'woodland', 'Easy' ], [ 'beach', 'Medium' ], [ 'alpine', 'Medium' ], [ 'candy', 'Hard' ], [ 'volcano', 'Extreme' ], [ 'station', 'Hard' ], [ 'space', 'Hard' ], [ 'candy', 'Medium' ], [ 'sports', 'Hard' ], [ 'prehistoric', 'Extreme' ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\campaign.test.js:19:1
+✖ winning campaign routes use every available command, including the optional demolition route (8467.9494ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      'attract',
+      'bash',
+      'block',
+      'build',
+  ...
+      'stack',
+  -   'swim',
+      'turn',
+      'walk'
+    ]
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/campaign.test.js:23:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      'attract',  'bash',
+      'block',    'build',
+      'climb',    'dig',
+      'explode',  'float',
+      'jump',     'mine',
+      'platform', 'run',
+      'stack',    'turn',
+      'walk'
+    ],
+    expected: [
+      'attract',  'bash',
+      'block',    'build',
+      'climb',    'dig',
+      'explode',  'float',
+      'jump',     'mine',
+      'platform', 'run',
+      'stack',    'swim',
+      'turn',     'walk'
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\chapters.test.js:2:1
+✖ each named chapter has ten matching landscapes and hazards (5.2994ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'Freaky Forest',
+  +   'Creature Comfort',
+  -   'Dunes',
+      'Mountain Rescue',
+      'Sweet Worlds',
+      'Lava Land',
+      'Neon Nights',
+      'Cosmic Chaos',
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/chapters.test.js:3:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Freaky Forest', 'Creature Comfort', 'Mountain Rescue', 'Sweet Worlds', 'Lava Land', 'Neon Nights', 'Cosmic Chaos', 'Food Fight', 'Stadium Scramble', 'Dino Disaster' ],
+    expected: [ 'Freaky Forest', 'Dunes', 'Mountain Rescue', 'Sweet Worlds', 'Lava Land', 'Neon Nights', 'Cosmic Chaos', 'Food Fight', 'Stadium Scramble', 'Dino Disaster' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\chapters.test.js:6:1
+✖ the swimming puzzle belongs to the beach, while mountain levels have snow (0.5443ms)
+  TypeError: Cannot read properties of undefined (reading 'theme')
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/chapters.test.js:7:62)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+
+test at tests\dunes.test.js:2:1
+✖ steep dunes allow a 75 percent ascent then slide facing downhill (18.6116ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'walk' !== 'slide'
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/dunes.test.js:6:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'walk',
+    expected: 'slide',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\dunes.test.js:11:1
+✖ birds are rejected below terrain, outside the sky and below entrances (0.7518ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/dunes.test.js:14:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\expansion.test.js:8:1
+✖ 25 new campaign maps preserve existing IDs and form five coherent chapters (10.4748ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(l.expansion)
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/expansion.test.js:13:28)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\progress.test.js:36:1
+✖ redesigned puzzles require a fresh perfect rescue while earlier unlocks remain (1.2678ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/progress.test.js:38:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\puzzles.test.js:8:1
+✖ ten bespoke puzzles have distinct inventories and puzzle identities (2.3217ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  16 !== 10
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzles.test.js:10:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 16,
+    expected: 10,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\puzzles.test.js:13:1
+✖ switches change actual gate and bridge collision, and restart restores both (19.1797ms)
+  TypeError: Cannot read properties of undefined (reading 'id')
+      at file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzles.test.js:15:104
+      at Array.find (<anonymous>)
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzles.test.js:15:83)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+
+test at tests\puzzles.test.js:21:1
+✖ rescue pole stays locked until the lower switch is reached (11.8224ms)
+  TypeError: Cannot read properties of undefined (reading 'x')
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzles.test.js:22:91)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\puzzles.test.js:38:2
+✖ Level 6 specialist obstacle cannot be solved by omitting stack (0.9553ms)
+  TypeError: Cannot read properties of undefined (reading 'floor')
+      at solvePuzzle (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzle-solutions.js:7:50)
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzles.test.js:39:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\puzzles.test.js:38:2
+✖ Level 10 specialist obstacle cannot be solved by omitting float (0.842ms)
+  TypeError: Cannot read properties of undefined (reading 'floor')
+      at solvePuzzle (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzle-solutions.js:7:50)
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/puzzles.test.js:39:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

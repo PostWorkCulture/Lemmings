@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Forest · Moving tree studies</title><link rel="icon" href="assets/game-icon.svg"><link rel="stylesheet" href="src/forest-tree-review.css"></head>
+<body>
+<header><a class="brand" href="./">L<span>LEMMINGS / FOREST</span></a><span class="preview">UNPUBLISHED TREE STUDY</span><a class="back" href="./?preview=forest-cleanup">Play Forest preview ↗</a></header>
+<main>
+<div class="intro"><div><p class="eyebrow">A SMALLER, MORE BEAUTIFUL FOREST</p><h1>Let the trees breathe.</h1><p class="lead">Three new tree designs, with quiet movement and roots that stay firmly planted.</p></div><button id="motion" aria-pressed="true">Pause wind <span>Ⅱ</span></button></div>
+<section class="studies" aria-label="Animated tree options">
+<article data-tree="old-oak"><div class="scene"><canvas aria-label="Old oak, moving gently in the wind"></canvas><span class="number">01</span><span class="scene-note">BROAD & SCULPTURAL</span></div><div class="caption"><h2>Old oak</h2><p>Rich bark, layered leaves and a strong, asymmetric silhouette.</p><button class="choose" data-choose="old-oak" aria-pressed="true">See on the level <span>↗</span></button></div></article>
+<article data-tree="silver-birch"><div class="scene"><canvas aria-label="Silver birch, moving gently in the wind"></canvas><span class="number">02</span><span class="scene-note">LIGHT & AIRY</span></div><div class="caption"><h2>Silver birch</h2><p>Pale bark and open branches, with space to see the route behind.</p><button class="choose" data-choose="silver-birch" aria-pressed="false">See on the level <span>↗</span></button></div></article>
+<article data-tree="weeping-willow"><div class="scene"><canvas aria-label="Weeping willow, moving gently in the wind"></canvas><span class="number">03</span><span class="scene-note">SOFT & FLOWING</span></div><div class="caption"><h2>Weeping willow</h2><p>Long, flowing foliage that catches a slightly slower breeze.</p><button class="choose" data-choose="weeping-willow" aria-pressed="false">See on the level <span>↗</span></button></div></article>
+</section>
+<section class="context" aria-label="Tree shown against Forest terrain"><div class="context-heading"><div><p class="eyebrow">IN CONTEXT · THE HOLLOW OAK</p><h2 id="context-name">Old oak</h2></div><p>One tree. Clear paths. A quiet background.</p></div><div class="context-scene"><canvas id="context-canvas" width="1600" height="752" aria-label="Forest level one with a sample tree"></canvas><span class="context-note">Visual placement preview · not added to the campaign</span></div></section>
+<p class="footer-note" id="load-status" role="status">Loading the tree artwork…</p>
+</main><script type="module" src="src/forest-tree-review.js"></script></body></html>

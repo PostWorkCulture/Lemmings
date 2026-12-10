@@ -1,0 +1,815 @@
+{
+  "checks": [
+    {
+      "level": 1,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 1,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 1,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 2,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 2,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 2,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 3,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 3,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 3,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 4,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 4,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 4,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 5,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 5,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 5,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 6,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 6,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 6,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 7,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 7,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 7,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 8,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 8,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 8,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 9,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 9,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 9,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 10,
+      "width": 1440,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": true,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 10,
+      "width": 1024,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": true,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 10,
+      "width": 390,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 11,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 11,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 11,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 12,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 12,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 12,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 13,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 13,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 13,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 14,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 14,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 14,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 15,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 15,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 15,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 16,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 16,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 16,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 17,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 17,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 17,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 18,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 18,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 18,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 19,
+      "width": 1440,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": true,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 19,
+      "width": 1024,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": true,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 19,
+      "width": 390,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 20,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 20,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 20,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 21,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 21,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 21,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 22,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 22,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 22,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 23,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 23,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 23,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 24,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 24,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 24,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 25,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 25,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 25,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 26,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 26,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 26,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 27,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 27,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 27,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 28,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 28,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 28,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 29,
+      "width": 1440,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": true,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 29,
+      "width": 1024,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": true,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 29,
+      "width": 390,
+      "vertical": true,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "auto"
+    },
+    {
+      "level": 30,
+      "width": 1440,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 30,
+      "width": 1024,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    },
+    {
+      "level": 30,
+      "width": 390,
+      "vertical": false,
+      "overflowX": false,
+      "overflowY": false,
+      "cssX": "hidden",
+      "cssY": "hidden"
+    }
+  ],
+  "errors": []
+}

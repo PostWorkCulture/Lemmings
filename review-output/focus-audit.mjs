@@ -1,0 +1,2 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+const f='review-output/visual-audit.mjs';let s=readFileSync(f,'utf8').replace('for(let chapter=0;chapter<10;chapter++){','for(let chapter=0;chapter<10;chapter++){\n  if(process.argv[3]&&chapter!==Number(process.argv[3])-1)continue;').replace('console.log(JSON.stringify({wall:hole.wall}));','console.log(JSON.stringify({wall:{x:hole.wall.x,y:hole.wall.y}}));');writeFileSync(f,s);

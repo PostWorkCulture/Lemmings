@@ -1,0 +1,54 @@
+✔ 100 active saved identities form ten ten-level chapters (1.8775ms)
+✔ chapter boundaries unlock the next two displayed maps, not the next save IDs (1.7127ms)
+✔ completed maps remain replayable after moving to a later chapter (0.2291ms)
+✔ new game resets old results while preserving player identity (1.2347ms)
+✔ withdrawn sweet maps cannot unlock or interrupt the active campaign (0.3084ms)
+✔ each named chapter has ten matching landscapes and hazards (1.7317ms)
+✔ Creature Comfort replaces Dunes while mountain levels retain snow (0.2735ms)
+✔ steep dunes allow a 75 percent ascent then slide facing downhill (217.1111ms)
+✔ birds are rejected below terrain, outside the sky and below entrances (1.9137ms)
+✔ 25 new campaign maps preserve existing IDs and form five coherent chapters (172.0791ms)
+✔ every new chapter has a majority-terrain map before any construction (3458.7992ms)
+✔ all new maps need intervention rather than rescuing themselves (8228.2133ms)
+✔ new-level stars and current level survive profile and cloud merges (1.5632ms)
+✔ stars open at most the next two levels and only earlier stars count (1.3637ms)
+✔ three stars require completion, a perfect rescue and strictly under target time (0.3328ms)
+✔ old progress migrates without inventing a timed star (0.4511ms)
+✔ gold stars require a completed 20/20 rescue with zero losses (0.3603ms)
+✔ missing the target does not interrupt remaining lemmings (222.8664ms)
+✖ redesigned puzzles require a fresh perfect rescue while earlier unlocks remain (0.3533ms)
+✔ micro levels award full stars for their own total, with the same time rule (0.2294ms)
+✔ six retained bespoke puzzles have distinct inventories and puzzle identities (1.1659ms)
+✔ switches change actual gate and bridge collision, and restart restores both (287.5079ms)
+✔ rescue pole stays locked until the lower switch is reached (63.8182ms)
+✔ multiple entrances distribute exactly twenty lemmings in a repeatable sequence (96.6839ms)
+✔ one-way masonry resists excavation from the wrong side (88.7144ms)
+✔ Level 6 specialist obstacle cannot be solved by omitting stack (580.8712ms)
+✔ Level 7 specialist obstacle cannot be solved by omitting bash (241.5217ms)
+✔ Level 10 specialist obstacle cannot be solved by omitting float (329.6297ms)
+✔ Level 9 specialist obstacle cannot be solved by omitting swim (672.4874ms)
+✔ Level 16 specialist obstacle cannot be solved by omitting jump (1067.8813ms)
+✔ Level 17 specialist obstacle cannot be solved by omitting climb (1898.5354ms)
+✔ Level 19 specialist obstacle cannot be solved by omitting bash (5448.4231ms)
+✔ Level 20 specialist obstacle cannot be solved by omitting platform (225.7476ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 32
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15555.5841
+
+✖ failing tests:
+
+test at tests\progress.test.js:36:1
+✖ redesigned puzzles require a fresh perfect rescue while earlier unlocks remain (0.3533ms)
+  ReferenceError: LEVELS is not defined
+      at TestContext.<anonymous> (file:///C:/Users/user/.codex/worktrees/original-worlds-rework/Lemmings/tests/progress.test.js:37:32)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

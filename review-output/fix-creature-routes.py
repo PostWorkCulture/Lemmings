@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('src/creature-level-data.js');s=p.read_text().replace('[[880,190],[940,150]]','[[880,190],[940,190]]').replace('[525,330],[650,285],[710,275]','[525,330],[650,285],[730,285]').replace('[[710,190],[790,200],[865,155],[935,155]]','[[730,190],[790,200],[865,155],[935,155]]').replace('[[700,277,189,1]]','[[720,285,190,1]]');p.write_text(s)
+p=Path('tests/connected-solution.js');s=p.read_text().replace("const {x}=connectedObstacle(g.level,'wall',wall)","const {x,y}=connectedObstacle(g.level,'wall',wall)").replace('if(distance>7&&distance<14)', 'if(distance>7&&distance<14&&Math.abs(u.y-y)<24)');p.write_text(s)

@@ -1,0 +1,15 @@
+✔ entrance doors start closed and remain open throughout release (1.4229ms)
+✔ doors close only after the last lemming clears them (0.2505ms)
+✔ spawn timing resets with a fresh level (306.1043ms)
+✔ rescue count and victory wait for the complete portal animation (283.4344ms)
+✔ lemmings turn and approach the doorway from either direction (193.4266ms)
+✔ overlapping arrivals count once each and cannot receive new jobs (7.6146ms)
+✔ restart clears unfinished exit animations (13.9274ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 856.9913

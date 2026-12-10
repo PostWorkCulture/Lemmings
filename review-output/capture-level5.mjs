@@ -1,0 +1,3 @@
+import fs from 'node:fs/promises';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE);const b=await chromium.launch({channel:'msedge',headless:true});
+const p=await b.newPage({viewport:{width:1920,height:1080}});const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:4174/world-playtest.html?level=4');await p.evaluate(async()=>await (await import('/src/forest-trees.js')).forestTreesReady);await p.waitForTimeout(1000);await p.screenshot({path:'review-output/level5-detail-first.png'});console.log(JSON.stringify({errors,canvas:await p.locator('#game').evaluate(c=>({w:c.width,h:c.height,rect:c.getBoundingClientRect().toJSON()}))}));await b.close();

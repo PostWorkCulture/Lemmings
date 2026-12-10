@@ -1,0 +1,1 @@
+import {readFileSync,writeFileSync} from 'node:fs';const p='tests/blocker-release.test.js';let s=readFileSync(p,'utf8').replaceAll('g.spawned=20','g.spawned=g.level.total').replace('g.saved=18','g.saved=g.level.total-2').replace('assert.equal(g.saved,19)','assert.equal(g.saved,g.level.total-1)');writeFileSync(p,s);

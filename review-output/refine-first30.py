@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('src/first30-polish.js');s=p.read_text();a=s.index('const peaks=');b=s.index('export function',a);s=s[:a]+"const peaks={14:[[[45,140],[205,42],[345,140]],[[360,140],[565,25],[730,140]],[[720,140],[830,68],[958,140]]]};\n"+s[b:];p.write_text(s)
+p=Path('src/connected-terrain.js');s=p.read_text().replace('bottom=Math.min(q.y+55,...below.map(y=>y-16))', 'bottom=Math.min(q.y+(l.creature===undefined?55:20+35*Math.sin(Math.PI*(x-q.x)/(q.right-q.x))),...below.map(y=>y-16))');p.write_text(s)
+p=Path('src/connected-art.js');s=p.read_text();s=s.replace("const gap=gaps.find(g=>x>=g.x&&x<=g.right&&y>=g.y-30&&y<g.y+55);if(gap)continue;", "const gap=gaps.find(g=>{if(x<g.x||x>g.right)return false;const curve=creature?Math.sin(Math.PI*(x-g.x)/(g.right-g.x)):1;return y>=g.y-(creature?5+25*curve:30)&&y<g.y+(creature?20+35*curve:55);});if(gap)continue;");p.write_text(s)
