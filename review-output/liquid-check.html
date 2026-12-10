@@ -1,0 +1,4 @@
+<!doctype html><title>Liquid shoreline rendering check</title><pre id="report">Checking rendered shorelines…</pre><script type="module">
+import {LEVELS} from '../src/levels.js';import {Game} from '../src/engine.js';import {renderTerrain} from '../src/art.js';
+const failures=[];let checked=0;for(const l of LEVELS.filter(l=>['water','lava'].includes(l.hazard))){const g=new Game(l.id),canvas=document.createElement('canvas');canvas.width=1000;canvas.height=g.height;renderTerrain(g,canvas);const data=canvas.getContext('2d').getImageData(0,g.hazardY,1000,g.height-g.hazardY).data;let visible=0;for(let i=3;i<data.length;i+=4)if(data[i])visible++;if(visible)failures.push({name:l.name,visible});checked++;}document.querySelector('#report').textContent=JSON.stringify({checked,failures});
+</script>

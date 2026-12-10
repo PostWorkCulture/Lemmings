@@ -1,3 +1,4 @@
+import {NEW_WORLDS} from './new-adventures.js';
 // One art direction per map. Scenic silhouettes sit behind solid, editable terrain.
 export const WORLDS=[
  ['woodland','Bramblewood','The Hollow Oak',['#142c2c','#416244'],['#6d4630','#815435','#966541','#583b2c','#b27c49'],['#b1cc65','#76984b','#4e703e'],'water'],
@@ -21,6 +22,7 @@ export const WORLDS=[
  ['station','Starport Nine','The Gravity Garden',['#15172e','#424362'],['#535b72','#67748b','#8397a5','#3e455d','#a1bcc3'],['#c8e1d5','#85b2b3','#5c8297'],'void'],
  ['enchanted','Prism Falls','Journey to the Rainbow',['#26334f','#83a4ad'],['#74618c','#8a78a1','#a192b4','#594c73','#bfafd0'],['#d3e3c1','#a6c3a6','#799e99'],'water']
 ].map(([key,world,name,sky,earth,grass,hazard])=>({key,world,name,sky,earth,grass,hazard,water:hazard==='syrup'?'#74506b':hazard==='sand'?'#988057':'#356a83',stone:['#596879','#72838d','#95a5a5','#415063']}));
+WORLDS.push(...NEW_WORLDS);
 export function applyWorlds(levels,themes){
  for(const [i,level] of levels.entries()){
   const world=WORLDS[i];themes[world.key]=world;level.theme=world.key;level.world=world.world;level.name=world.name;level.objects=[];level.hazard=world.hazard;

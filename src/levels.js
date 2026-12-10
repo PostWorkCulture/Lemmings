@@ -182,3 +182,7 @@ for(const [id,x,y,w] of [[35,300,260,150],[36,500,270,65],[37,580,380,60],[38,36
  l.objects.push({type:'lavaPool',x,y,w,h});
  l.hints.push('The recessed lava is lethal. Prepare the crossing before releasing the crowd.');
 }
+
+import {NEW_WORLDS,newAdventures} from './new-adventures.js';
+for(const w of NEW_WORLDS){THEMES[w.key]=w;CHAPTERS.push({name:w.world,theme:w.key,difficulty:w.difficulty});}
+for(const level of newAdventures()){level.campaignIndex=CAMPAIGN.length;LEVELS.push(level);CAMPAIGN.push(level);}

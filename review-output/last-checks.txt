@@ -1,0 +1,13 @@
+✔ every campaign exit supports both outer feet across its entire base (181.9194ms)
+✔ 25 new campaign maps preserve existing IDs and form five coherent chapters (3.0716ms)
+✔ every new chapter has a majority-terrain map before any construction (434.2992ms)
+✔ all new maps need intervention rather than rescuing themselves (6709.3697ms)
+✔ new-level stars and current level survive profile and cloud merges (1.2895ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9229.3396

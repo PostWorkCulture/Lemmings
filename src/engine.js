@@ -49,6 +49,7 @@ export class Game {
     if(['block','attract'].includes(skill)&&u.state===skill)skill='walk';
     if(skill==='walk'&&u.state==='block')u.dir=u.releaseDir??u.dir;
     if(skill==='block')u.releaseDir=null;
+    if(skill==='fence'){u.fenceStarted=false;u.fenceApproach=0;}
     if(skill==='bash'){u.bashStarted=false;u.bashApproach=0;}
     if(skill!=='walk')this.stock[skill]--;
     if(SKILLS[skill].permanent){u.abilities={...u.abilities,[skill]:true};}
@@ -115,16 +116,27 @@ export class Game {
 
       if(u.x>=this.level.exitX-12&&u.x<=this.level.exitX+20&&Math.abs(u.y-this.level.exitY)<5){u.state='exit';u.exitTick=0;u.exitStartX=u.x;continue;}
       if(u.state==='fall') {
-        u.vy=Math.min(u.vy+(this.level.gravity||.19),u.abilities?.float?.9:4);
+        u.vy=Math.min(u.vy+(this.level.gravity||.19),u.abilities?.glide?.8:u.abilities?.float?.9:4);
+        if(u.abilities?.glide){const nx=u.x+u.dir*1.5;if(this.at(nx,u.y-8)){u.dir*=-1;}else u.x=nx;}
         let landed=false;
         for(let y=u.y;y<=u.y+u.vy;y+=.5)if(this.at(u.x,y)){u.y=Math.floor(y);landed=true;break;}
-        if(landed){if(u.y-u.fallStart>155&&!u.abilities?.float)this.remove(u);else {u.state='walk';u.vy=0;}}else u.y+=u.vy;
+        if(landed){if(u.y-u.fallStart>155&&!u.abilities?.float&&!u.abilities?.glide)this.remove(u);else {u.state='walk';u.vy=0;}}else u.y+=u.vy;
         continue;
       }
       if(!this.at(u.x,u.y)){this.fall(u);continue;}
       if(u.state==='block'||u.state==='attract')continue;
       if(u.state==='walk'&&this.units.some(b=>b.state==='attract'&&Math.hypot(b.x-u.x,b.y-u.y)<70))continue;
       if(u.state==='explode'){if(++u.jobTick>=180){for(let y=-26;y<=26;y++){const w=Math.sqrt(26*26-y*y);this.rect(u.x-w,u.y-12+y,w*2,1,0);}this.remove(u);}continue;}
+      if(u.state==='fence'){
+        if(++u.jobTick%8===0){
+          const nx=Math.round(u.x+u.dir*3),ny=u.fenceStarted?u.y-2:u.y;let earth=false,steel=false;
+          for(let yy=ny-24;yy<u.y;yy++)for(let xx=nx-7;xx<nx+8;xx++){const t=this.at(xx,yy);if(t===2||(t===1&&(this.level.oneWay||[]).some(z=>xx>=z.x&&xx<z.x+z.w&&yy>=z.y&&yy<z.y+z.h&&u.dir!==z.dir)))steel=true;if(t===1||t===3)earth=true;}
+          if(steel){u.state='walk';continue;}
+          if(!earth){if(!u.fenceStarted&&(u.fenceApproach||0)<36){u.fenceApproach+=3;u.x=nx;if(!this.at(u.x,u.y))this.fall(u);}else u.state='walk';continue;}
+          if(!u.fenceStarted&&!this.at(nx,u.y-1)){u.x=nx;continue;}
+          u.fenceStarted=true;for(let xx=nx-8;xx<nx+9;xx++){const floor=ny-Math.floor((xx-nx)*u.dir*2/3);this.rect(xx,ny-26,1,floor-(ny-26),0);}u.x=nx;u.y=ny;if(!this.at(u.x,u.y))this.fall(u);
+        }continue;
+      }
       if(u.state==='bash'||u.state==='mine'){
         if(++u.jobTick%8===0){const mining=u.state==='mine',nx=u.x+u.dir*3,ny=u.y+(mining?2:0);let steel=false,earth=false;
           for(let y=ny-22;y<ny+(mining?3:0);y++)for(let x=nx-7;x<nx+8;x++){const t=this.at(x,y);if(t===2||(t===1&&(this.level.oneWay||[]).some(z=>x>=z.x&&x<z.x+z.w&&y>=z.y&&y<z.y+z.h&&u.dir!==z.dir)))steel=true;if(t===1||t===3)earth=true;}

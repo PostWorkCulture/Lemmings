@@ -10,6 +10,8 @@ export const SKILLS={
  float:{name:'Parachuter',help:'Permanently gain a parachute for safe long falls.',permanent:true,air:true},
  jump:{name:'Jumper',help:'Take one long leap in the current direction.'},
  swim:{name:'Swimmer',help:'Permanently learn to survive water and swim to a bank. Lava is still deadly.',permanent:true,air:true},
+ fence:{name:'Fencer',help:'Cut a rising tunnel through soft terrain. Each stroke carves a step the whole crowd can climb. Steel stops the blade.'},
+ glide:{name:'Glider',help:'Permanently gain a hang glider. Move forward while descending slowly across long gaps. Walls turn the glider back.',permanent:true,air:true},
  run:{name:'Runner',help:'Permanently walk twice as fast.',permanent:true},
  stack:{name:'Stacker',help:'Build a vertical column of 12 blocks, then step off.'},
  turn:{name:'Turner',help:'Turn this lemming around immediately.'},

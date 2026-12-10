@@ -1,0 +1,88 @@
+✔ each named chapter has ten matching landscapes and hazards (1.5776ms)
+✔ the swimming puzzle belongs to the beach, while mountain levels have snow (0.1756ms)
+✔ every campaign exit supports both outer feet across its entire base (265.7301ms)
+✔ new adventure 51 has a full rescue within the star target (148.4725ms)
+✔ new adventure 52 has a full rescue within the star target (121.8686ms)
+✔ new adventure 53 has a full rescue within the star target (23.0224ms)
+✔ new adventure 54 has a full rescue within the star target (34.8472ms)
+✔ new adventure 55 has a full rescue within the star target (84.4598ms)
+✔ new adventure 56 has a full rescue within the star target (132.0848ms)
+✔ new adventure 57 has a full rescue within the star target (45.3133ms)
+✔ new adventure 58 has a full rescue within the star target (118.3128ms)
+✔ new adventure 59 has a full rescue within the star target (228.9445ms)
+✔ new adventure 60 has a full rescue within the star target (161.501ms)
+✔ new adventure 61 has a full rescue within the star target (180.825ms)
+✔ new adventure 62 has a full rescue within the star target (7.0188ms)
+✔ new adventure 63 has a full rescue within the star target (100.1738ms)
+✔ new adventure 64 has a full rescue within the star target (11.8635ms)
+✔ new adventure 65 has a full rescue within the star target (33.9664ms)
+✔ new adventure 66 has a full rescue within the star target (151.1132ms)
+✔ new adventure 67 has a full rescue within the star target (63.8902ms)
+✔ new adventure 68 has a full rescue within the star target (81.3582ms)
+✔ new adventure 69 has a full rescue within the star target (155.8032ms)
+✔ new adventure 70 has a full rescue within the star target (170.0315ms)
+✔ new adventure 71 has a full rescue within the star target (54.5835ms)
+✔ new adventure 72 has a full rescue within the star target (6.8314ms)
+✔ new adventure 73 has a full rescue within the star target (92.9478ms)
+✔ new adventure 74 has a full rescue within the star target (12.2144ms)
+✔ new adventure 75 has a full rescue within the star target (35.7185ms)
+✔ new adventure 76 has a full rescue within the star target (138.9577ms)
+✔ new adventure 77 has a full rescue within the star target (48.4212ms)
+✔ new adventure 78 has a full rescue within the star target (60.2407ms)
+✔ new adventure 79 has a full rescue within the star target (151.3544ms)
+✔ new adventure 80 has a full rescue within the star target (172.0298ms)
+✔ new adventure 81 has a full rescue within the star target (54.7054ms)
+✔ new adventure 82 has a full rescue within the star target (6.0761ms)
+✔ new adventure 83 has a full rescue within the star target (145.7893ms)
+✔ new adventure 84 has a full rescue within the star target (10.9941ms)
+✔ new adventure 85 has a full rescue within the star target (32.1708ms)
+✔ new adventure 86 has a full rescue within the star target (138.9837ms)
+✔ new adventure 87 has a full rescue within the star target (70.0775ms)
+✖ new adventure 88 has a full rescue within the star target (434.4285ms)
+✔ new adventure 89 has a full rescue within the star target (158.2501ms)
+✔ new adventure 90 has a full rescue within the star target (172.3001ms)
+✔ new adventure 91 has a full rescue within the star target (110.3595ms)
+✔ new adventure 92 has a full rescue within the star target (6.6013ms)
+✔ new adventure 93 has a full rescue within the star target (146.1719ms)
+✔ new adventure 94 has a full rescue within the star target (11.6595ms)
+✔ new adventure 95 has a full rescue within the star target (31.8802ms)
+✔ new adventure 96 has a full rescue within the star target (141.1309ms)
+✔ new adventure 97 has a full rescue within the star target (73.2405ms)
+✔ new adventure 98 has a full rescue within the star target (41.2093ms)
+✔ new adventure 99 has a full rescue within the star target (130.274ms)
+✔ new adventure 100 has a full rescue within the star target (168.4699ms)
+✔ new maps have distinct geometry, varied rescue sizes and all five worlds (1.8477ms)
+✔ new save IDs survive profile merges without changing original progress (0.6643ms)
+✔ fencer cannot cut steel and releases cleanly to Walker (1.4402ms)
+✔ glider advances during a fall, lands safely and is not consumed twice (1.9154ms)
+ℹ tests 57
+ℹ suites 0
+ℹ pass 56
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7142.7633
+
+✖ failing tests:
+
+test at tests\new-adventures.test.js:8:27
+✖ new adventure 88 has a full rescue within the star target (434.4285ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  2 !== 5
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/new-adventures.test.js:9:44)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 5,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

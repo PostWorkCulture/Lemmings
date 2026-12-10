@@ -348,5 +348,355 @@
     "seconds": 49.23,
     "peak": 0.368,
     "rms": 0.103
+  },
+  {
+    "title": "Circuit Breakers",
+    "file": "assets/audio/level-51.wav",
+    "seconds": 49.23,
+    "peak": 0.374,
+    "rms": 0.114
+  },
+  {
+    "title": "Climb the Equaliser",
+    "file": "assets/audio/level-52.wav",
+    "seconds": 49.23,
+    "peak": 0.403,
+    "rms": 0.125
+  },
+  {
+    "title": "Five Pixels from Home",
+    "file": "assets/audio/level-53.wav",
+    "seconds": 49.23,
+    "peak": 0.359,
+    "rms": 0.096
+  },
+  {
+    "title": "The Neon Switchback",
+    "file": "assets/audio/level-54.wav",
+    "seconds": 49.23,
+    "peak": 0.356,
+    "rms": 0.101
+  },
+  {
+    "title": "Across the Blackout",
+    "file": "assets/audio/level-55.wav",
+    "seconds": 49.23,
+    "peak": 0.365,
+    "rms": 0.105
+  },
+  {
+    "title": "Inside the Arcade",
+    "file": "assets/audio/level-56.wav",
+    "seconds": 49.23,
+    "peak": 0.369,
+    "rms": 0.111
+  },
+  {
+    "title": "Bass Drop",
+    "file": "assets/audio/level-57.wav",
+    "seconds": 49.23,
+    "peak": 0.374,
+    "rms": 0.126
+  },
+  {
+    "title": "Crossfade Crossing",
+    "file": "assets/audio/level-58.wav",
+    "seconds": 49.23,
+    "peak": 0.36,
+    "rms": 0.099
+  },
+  {
+    "title": "The Light-loop Detour",
+    "file": "assets/audio/level-59.wav",
+    "seconds": 49.23,
+    "peak": 0.385,
+    "rms": 0.101
+  },
+  {
+    "title": "Last Life at Midnight",
+    "file": "assets/audio/level-60.wav",
+    "seconds": 49.23,
+    "peak": 0.349,
+    "rms": 0.102
+  },
+  {
+    "title": "The Pocket Planet",
+    "file": "assets/audio/level-61.wav",
+    "seconds": 49.23,
+    "peak": 0.381,
+    "rms": 0.114
+  },
+  {
+    "title": "Five on the Far Side",
+    "file": "assets/audio/level-62.wav",
+    "seconds": 49.23,
+    "peak": 0.366,
+    "rms": 0.12
+  },
+  {
+    "title": "Saturn Stairway",
+    "file": "assets/audio/level-63.wav",
+    "seconds": 49.23,
+    "peak": 0.351,
+    "rms": 0.095
+  },
+  {
+    "title": "A Tunnel to the Stars",
+    "file": "assets/audio/level-64.wav",
+    "seconds": 49.23,
+    "peak": 0.357,
+    "rms": 0.103
+  },
+  {
+    "title": "Between Two Moons",
+    "file": "assets/audio/level-65.wav",
+    "seconds": 49.23,
+    "peak": 0.358,
+    "rms": 0.101
+  },
+  {
+    "title": "Heart of the Moon",
+    "file": "assets/audio/level-66.wav",
+    "seconds": 49.23,
+    "peak": 0.364,
+    "rms": 0.113
+  },
+  {
+    "title": "The Orbit Elevator",
+    "file": "assets/audio/level-67.wav",
+    "seconds": 49.23,
+    "peak": 0.377,
+    "rms": 0.125
+  },
+  {
+    "title": "Meteor Miners",
+    "file": "assets/audio/level-68.wav",
+    "seconds": 49.23,
+    "peak": 0.358,
+    "rms": 0.098
+  },
+  {
+    "title": "The Wormhole Route",
+    "file": "assets/audio/level-69.wav",
+    "seconds": 49.23,
+    "peak": 0.365,
+    "rms": 0.101
+  },
+  {
+    "title": "Escape Velocity",
+    "file": "assets/audio/level-70.wav",
+    "seconds": 49.23,
+    "peak": 0.341,
+    "rms": 0.103
+  },
+  {
+    "title": "The Big Cheese",
+    "file": "assets/audio/level-71.wav",
+    "seconds": 49.23,
+    "peak": 0.372,
+    "rms": 0.115
+  },
+  {
+    "title": "Five in a Pickle",
+    "file": "assets/audio/level-72.wav",
+    "seconds": 49.23,
+    "peak": 0.39,
+    "rms": 0.127
+  },
+  {
+    "title": "The Pizza Ascent",
+    "file": "assets/audio/level-73.wav",
+    "seconds": 49.23,
+    "peak": 0.36,
+    "rms": 0.097
+  },
+  {
+    "title": "Cheddar Switchback",
+    "file": "assets/audio/level-74.wav",
+    "seconds": 49.23,
+    "peak": 0.366,
+    "rms": 0.101
+  },
+  {
+    "title": "Flying Takeaway",
+    "file": "assets/audio/level-75.wav",
+    "seconds": 49.23,
+    "peak": 0.361,
+    "rms": 0.106
+  },
+  {
+    "title": "The Triple-decker",
+    "file": "assets/audio/level-76.wav",
+    "seconds": 49.23,
+    "peak": 0.357,
+    "rms": 0.113
+  },
+  {
+    "title": "Lettuce Go Up",
+    "file": "assets/audio/level-77.wav",
+    "seconds": 49.23,
+    "peak": 0.386,
+    "rms": 0.125
+  },
+  {
+    "title": "Under the Sesame",
+    "file": "assets/audio/level-78.wav",
+    "seconds": 49.23,
+    "peak": 0.384,
+    "rms": 0.101
+  },
+  {
+    "title": "The Secret Sauce Route",
+    "file": "assets/audio/level-79.wav",
+    "seconds": 49.23,
+    "peak": 0.365,
+    "rms": 0.101
+  },
+  {
+    "title": "The Midnight Feast",
+    "file": "assets/audio/level-80.wav",
+    "seconds": 49.23,
+    "peak": 0.343,
+    "rms": 0.104
+  },
+  {
+    "title": "Extra Time",
+    "file": "assets/audio/level-81.wav",
+    "seconds": 49.23,
+    "peak": 0.368,
+    "rms": 0.116
+  },
+  {
+    "title": "Five-a-side",
+    "file": "assets/audio/level-82.wav",
+    "seconds": 49.23,
+    "peak": 0.388,
+    "rms": 0.127
+  },
+  {
+    "title": "The Away-leg Detour",
+    "file": "assets/audio/level-83.wav",
+    "seconds": 49.23,
+    "peak": 0.354,
+    "rms": 0.097
+  },
+  {
+    "title": "Up the Touchline",
+    "file": "assets/audio/level-84.wav",
+    "seconds": 49.23,
+    "peak": 0.354,
+    "rms": 0.104
+  },
+  {
+    "title": "The Long Jump",
+    "file": "assets/audio/level-85.wav",
+    "seconds": 49.23,
+    "peak": 0.354,
+    "rms": 0.103
+  },
+  {
+    "title": "Inside the Match Ball",
+    "file": "assets/audio/level-86.wav",
+    "seconds": 49.23,
+    "peak": 0.356,
+    "rms": 0.113
+  },
+  {
+    "title": "The Podium Climb",
+    "file": "assets/audio/level-87.wav",
+    "seconds": 49.23,
+    "peak": 0.376,
+    "rms": 0.126
+  },
+  {
+    "title": "Digging for the Cup",
+    "file": "assets/audio/level-88.wav",
+    "seconds": 49.23,
+    "peak": 0.366,
+    "rms": 0.098
+  },
+  {
+    "title": "The Shuttle Crossing",
+    "file": "assets/audio/level-89.wav",
+    "seconds": 49.23,
+    "peak": 0.366,
+    "rms": 0.102
+  },
+  {
+    "title": "The Final Whistle",
+    "file": "assets/audio/level-90.wav",
+    "seconds": 49.23,
+    "peak": 0.342,
+    "rms": 0.104
+  },
+  {
+    "title": "Jurassic Jawbreak",
+    "file": "assets/audio/level-91.wav",
+    "seconds": 49.23,
+    "peak": 0.367,
+    "rms": 0.112
+  },
+  {
+    "title": "Five Fossil Finders",
+    "file": "assets/audio/level-92.wav",
+    "seconds": 49.23,
+    "peak": 0.374,
+    "rms": 0.121
+  },
+  {
+    "title": "The Amber Detour",
+    "file": "assets/audio/level-93.wav",
+    "seconds": 49.23,
+    "peak": 0.352,
+    "rms": 0.094
+  },
+  {
+    "title": "The Fossil Stair",
+    "file": "assets/audio/level-94.wav",
+    "seconds": 49.23,
+    "peak": 0.354,
+    "rms": 0.1
+  },
+  {
+    "title": "Flight of the Pterosaur",
+    "file": "assets/audio/level-95.wav",
+    "seconds": 49.23,
+    "peak": 0.373,
+    "rms": 0.104
+  },
+  {
+    "title": "The Amber Labyrinth",
+    "file": "assets/audio/level-96.wav",
+    "seconds": 49.23,
+    "peak": 0.357,
+    "rms": 0.112
+  },
+  {
+    "title": "The Egg Tower",
+    "file": "assets/audio/level-97.wav",
+    "seconds": 49.23,
+    "peak": 0.383,
+    "rms": 0.124
+  },
+  {
+    "title": "Inside the Dinosaur",
+    "file": "assets/audio/level-98.wav",
+    "seconds": 49.23,
+    "peak": 0.37,
+    "rms": 0.099
+  },
+  {
+    "title": "The Last Bone Bridge",
+    "file": "assets/audio/level-99.wav",
+    "seconds": 49.23,
+    "peak": 0.379,
+    "rms": 0.101
+  },
+  {
+    "title": "Escape from Extinction",
+    "file": "assets/audio/level-100.wav",
+    "seconds": 49.23,
+    "peak": 0.34,
+    "rms": 0.103
   }
 ]

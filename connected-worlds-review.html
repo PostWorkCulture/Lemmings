@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lemmings · Connected worlds</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101217;color:#f6f4ef;font:16px/1.5 system-ui,sans-serif}header{padding:28px 4vw 18px;border-bottom:1px solid #ffffff18}header p{max-width:850px;color:#b9c1ce;margin:8px 0}h1{font-size:clamp(26px,3vw,40px);letter-spacing:-1px;margin:5px 0}small,.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#e3c66e;text-transform:uppercase}nav{display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}button{font:inherit;color:#dce1eb;background:#20252e;border:1px solid #3c4553;border-radius:8px;padding:9px 16px;cursor:pointer}button:hover{border-color:#b0bfd7}button[aria-selected=true]{background:#ece5cd;color:#181b22;border-color:#ece5cd;font-weight:750}button:focus-visible,a:focus-visible{outline:3px solid #70d9ff;outline-offset:3px}main{padding:25px 4vw 50px}.world-heading{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:15px}.world-heading h2{margin:0;font-size:23px}.world-heading p{color:#abb5c5;margin:0}article{border:1px solid #ffffff20;border-radius:14px;overflow:hidden;margin-bottom:30px;background:#181d26}.canvas-wrap{background:var(--scene);padding:16px 2%;position:relative}canvas{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}.caption{padding:22px 25px;display:grid;grid-template-columns:1fr 1.7fr;gap:25px}.caption h3{font-size:26px;margin:2px 0 8px;letter-spacing:-.5px}.caption p{margin:4px 0 12px;color:#c3cbd7}.route{font-size:16px}.skills{font-size:13px;color:#e5d794!important}.study-note{border-top:1px solid #ffffff15;padding:12px 25px;font-size:12px;color:#9ba6b7}.error{padding:30px;color:#ffb7b7}footer{color:#9ba6b7;font-size:13px;padding:0 4vw 30px}a{color:#9adfff}@media(max-width:700px){.caption{grid-template-columns:1fr;gap:5px;padding:18px}.canvas-wrap{padding:16px 0}nav button{flex-grow:1;font-size:14px}canvas{max-height:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Ten new landscape studies · Preview only</div>
+<h1>Objects that make an adventure.</h1><p><a href="connected-campaign.html">Explore the full 50-landscape collection →</a></p>
+<p>Two different routes for each world. Oversized objects connect through their natural shapes, with room to climb, tunnel, bridge and recover below.</p>
+<nav aria-label="Choose a world" role="tablist"></nav>
+</header>
+<main id="preview" aria-live="polite"></main>
+<footer>These are new visual designs and proposed puzzles, not playable or tested levels. Nothing from this review has been published. <a href="next-worlds.html">Earlier playable draft</a></footer>
+<script type="module">
+const worlds={
+neon:{title:'Neon Nights',background:'#111128',idea:'Two machines, two very different journeys.',levels:[
+['Pinball Panic','A descending basin and an uphill loop.','Drop down the launch ramp, contain the group in the basin, then release a scout onto the flipper. Time the crossing towards the loop before bringing the crowd through. The loop gives a high route; the basin provides a lower recovery route.','Proposed tools: Blocker · Jumper · Builder. A new magnetic-loop mechanic would need prototyping.'],
+['Headphone Highway','One enormous arch, with a cable route underneath.','Climb the left speaker towards the headband for the long upper crossing, or excavate through its casing to reach the cable below. Bridge the cable break and ascend the right speaker. Two routes trade height against construction tools.','Proposed tools: Climber · Basher · Platformer · Floater.']
+]},
+space:{title:'Cosmic Chaos',background:'#111827',idea:'Use the wreckage to cross between enormous celestial bodies.',levels:[
+['Slingshot Salvage','Moon crater → wrecked ship → planetary ring.','Free the group from the crescent crater through one cracked rock plug. Cross the wreck and repair the solar-panel gap, then follow the rising ring around the planet to the upper-right finish. The wreck is the bridge, not a decoration.','Proposed tools: Basher · Builder · Blocker · Climber.'],
+['Comet Corkscrew','A climb from the rover into a curled ice cavern.','Start beside the rover at the bottom. Its ramp feeds the ice passage; the satellite mast carries the route towards the dish. Open a shortcut through the ice, then work back towards the upper ledge. Safe descent areas make parachuters useful during exploration.','Proposed tools: Miner · Builder · Climber · Floater.']
+]},
+food:{title:'Food Fight',background:'#222535',idea:'A takeaway crossing and a breakfast ascent, built from the food itself.',levels:[
+['Takeaway Tangle','Burger tunnel → fries bridge → pizza slope → cheese.','Open the burger passage, extend the fries over the ketchup bowl and climb the pizza into the cheese wedge. The fork anchors a higher spaghetti route back towards the bun, offering an alternative for a scout. Keep the sauce contained beneath the crossing.','Proposed tools: Basher · Platformer · Climber · Blocker.'],
+['Breakfast Breakout','Pancake steps, a bacon bridge and a spoon ramp.','Descend the pancake stack and repair the break in the bacon above the syrup saucer. Clear the strawberry plug inside the toast arch, then use the cereal bowl and spoon to climb towards the finish. A single connected breakfast replaces separate shelves.','Proposed tools: Builder · Basher · Jumper · Floater.']
+]},
+sports:{title:'Stadium Scramble',background:'#15262a',idea:'Proper football, with sporting equipment doing real structural work.',levels:[
+['Cup Final','Football bank → trampoline → racket → trophy.','Tunnel through the seam of the round football. Use the trampoline to reach the tilted racket, then build across the stepped pins towards the trophy. The sagging goal net forms a lower recovery route for missed jumps.','Proposed tools: Basher · Builder · Jumper. Trampoline and net landings need collision testing.'],
+['Centre Court','A basketball hill linking a hoop, pole and running track.','Use the pole and ball shoulder to gain height, or clear the tennis-ball obstruction in the lower tunnel. The horizontal racket carries the group towards the raised running track, where one short construction job completes the crossing.','Proposed tools: Climber · Basher · Platformer · Blocker.']
+]},
+dino:{title:'Dino Disaster',background:'#202627',idea:'Connected bones and rooted landscapes, rather than isolated fossil props.',levels:[
+['Backbone Bridge','Enter the jaw and travel along one complete skeleton.','Begin inside the open skull. The spine climbs towards the tail, while the ribs enclose a lower passage with eggs and an amber obstruction. Repair the missing vertebra connection, or excavate the lower route and climb back to the tail.','Proposed tools: Builder · Miner · Climber · Blocker.'],
+['The Eggscape','A low nest beneath a fossil bridge and amber cliff.','Start in the cracked egg and escape through its shell. Follow the huge leg bone towards the amber outcrop, or take the lower cave and remove its rock plug. The rooted vine provides a possible return path for a scouting lemming.','Proposed tools: Basher · Climber · Builder · Floater.']
+]}
+};
+const nav=document.querySelector('nav'), main=document.querySelector('main');
+let data;
+try{const response=await fetch('assets/worlds/studies/crops.json');if(!response.ok)throw Error('Preview data unavailable');data=await response.json();}catch(error){main.textContent=error.message;main.className='error';}
+let request=0;
+async function show(key){
+ if(!worlds[key])key='neon';const token=++request,w=worlds[key];
+ history.replaceState(null,'',`#${key}`);
+ for(const b of nav.children)b.setAttribute('aria-selected',String(b.dataset.world===key));
+ main.innerHTML='';const heading=document.createElement('div');heading.className='world-heading';heading.innerHTML=`<h2>${w.title}</h2><p>${w.idea}</p>`;main.append(heading);
+ const img=new Image();img.src=data[key].file;try{await img.decode();}catch{main.insertAdjacentHTML('beforeend','<p class="error">The preview image could not load. Please reload this page.</p>');return;}if(token!==request)return;
+ w.levels.forEach((l,i)=>{
+  const article=document.createElement('article');article.style.setProperty('--scene',w.background);
+  article.innerHTML=`<div class="canvas-wrap"><canvas role="img" aria-label="${l[0]} connected terrain design"></canvas></div><div class="caption"><div><small>Landscape ${i+1} of 2</small><h3>${l[0]}</h3><p>${l[1]}</p></div><div><small>Proposed puzzle</small><p class="route">${l[2]}</p><p class="skills">${l[3]}</p></div></div><div class="study-note">Design study · Entrances, exits, safe landing zones and collision geometry will be placed and tested during implementation.</div>`;
+  const canvas=article.querySelector('canvas'),[x,y,width,height]=data[key].boxes[i];canvas.width=width;canvas.height=height;canvas.getContext('2d').drawImage(img,x,y,width,height,0,0,width,height);main.append(article);
+ });
+}
+for(const [key,w] of Object.entries(worlds)){const b=document.createElement('button');b.type='button';b.role='tab';b.dataset.world=key;b.textContent=w.title;b.setAttribute('aria-selected','false');b.addEventListener('click',()=>show(key));nav.append(b);}
+if(data)show(location.hash.slice(1)||'neon');
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+</script>
+</body>
+</html>

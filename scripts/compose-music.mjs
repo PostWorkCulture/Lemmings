@@ -10,7 +10,7 @@ export const SCORES=[
 ];
 for(let i=5;i<LEVELS.length;i++){
  const base=SCORES[i%5],variant=Math.floor(i/5),shift=(i*3)%8;
- SCORES.push({...base,file:`level-${i+1}`,title:LEVELS[i].name,bpm:Math.min(156,104+i*2),root:base.root+variant-2,
+ SCORES.push({...base,file:`level-${i+1}`,title:LEVELS[i].name,bpm:Math.min(156,104+i*2),root:base.root+(i>=50?variant%4:variant)-2,
  progress:base.progress.map((n,j)=>base.progress[(j+variant)%8]),
  phrases:base.phrases.map((_,bar)=>base.phrases[(bar+shift)%8].map((n,j)=>n<0?-1:((variant===2?9-n:n)+((j+bar)%3===0?variant:0))%10))});
 }

@@ -1,3 +1,4 @@
+import {paintNewTerrain} from './new-world-art.js';
 import {paintSweetTerrain} from './expansion-art.js';
 import {CLASSIC_ENTRANCE} from './classic-entrance.js';
 import {rocketHeight} from './levels.js';
@@ -59,6 +60,19 @@ export function renderTerrain(game,canvas) {
   if(canvas.height!==game.height)canvas.height=game.height;
   const terrainAt=(x,y)=>x<0||x>=WIDTH||y<0||y>=game.height?0:game.terrain[Math.floor(y)*WIDTH+Math.floor(x)];
   const c=canvas.getContext('2d');c.clearRect(0,0,WIDTH,game.height);
+  if(game.level.newAdventure){
+    paintNewTerrain(c,game);
+    // Atlas worlds already carry their material detail. Only hard anchors and
+    // player-built yellow steps need the pixel renderer above that artwork.
+    const overlay=document.createElement('canvas');overlay.width=WIDTH;overlay.height=game.height;
+    const o=overlay.getContext('2d'),p=o.createImageData(WIDTH,game.height);
+    for(let i=0;i<game.terrain.length;i++)if(game.terrain[i]===2||game.terrain[i]===3){
+      const type=game.terrain[i],y=Math.floor(i/WIDTH),rim=y===0||!game.terrain[i-WIDTH];
+      const rgb=type===3?(y%2?[196,154,41]:[239,210,91]):rim?[201,213,217]:[74,88,104];
+      p.data.set([...rgb,255],i*4);
+    }
+    o.putImageData(p,0,0);c.drawImage(overlay,0,0);return;
+  }
   const theme=THEMES[game.level.theme];const colors={1:theme.earth,2:theme.stone,3:palettes[3]};
   const pixels=c.createImageData(WIDTH,game.height),cache={},snowDepth=new Uint16Array(WIDTH);
   for(let y=0;y<game.height;y++)for(let x=0;x<WIDTH;x++){
@@ -141,7 +155,7 @@ export function renderTerrain(game,canvas) {
     if(!cache[color])cache[color]=[parseInt(color.slice(1,3),16),parseInt(color.slice(3,5),16),parseInt(color.slice(5,7),16)];
     const rgb=cache[color],i=(y*WIDTH+x)*4;pixels.data[i]=rgb[0];pixels.data[i+1]=rgb[1];pixels.data[i+2]=rgb[2];pixels.data[i+3]=255;
   }
-  c.putImageData(pixels,0,0); if((game.level.sweetPieces||game.level.bonusSweet!==undefined))paintSweetTerrain(c,game);
+  c.putImageData(pixels,0,0);if((game.level.sweetPieces||game.level.bonusSweet!==undefined))paintSweetTerrain(c,game);
   // Grass follows the editable surface, including the rim of dug tunnels.
   if(['forest','woodland','treehouse','highland'].includes(game.level.theme))for(let x=46;x<960;x+=7)for(const y of [...new Set(game.level.terrain.filter(r=>r[4]===1).map(r=>r[1]))])if(terrainAt(x,y)===1&&!terrainAt(x,y-1)){
     const h=hash(x,y)%5;c.fillStyle=theme.grass[1];c.fillRect(x,y-3-h,2,3+h);c.fillStyle=theme.grass[0];c.fillRect(x+2,y-2,2,2);
@@ -258,7 +272,8 @@ export function skillIcon(c,w,h,pose='walk') {
   }
   if(!['walk','block','build','dig'].includes(pose)){
     c.strokeStyle='#d9d9bb';c.lineWidth=2;c.fillStyle='#bc9b69';
-    if(['bash','mine'].includes(pose)){c.beginPath();c.moveTo(39,42);c.lineTo(52,24);c.stroke();c.strokeStyle='#acbfc8';c.lineWidth=4;c.beginPath();c.moveTo(43,23);c.lineTo(57,29);c.stroke();}
+    if(['bash','mine','fence'].includes(pose)){c.beginPath();c.moveTo(39,42);c.lineTo(52,24);c.stroke();c.strokeStyle='#acbfc8';c.lineWidth=4;c.beginPath();c.moveTo(43,23);c.lineTo(57,29);c.stroke();}
+    else if(pose==='glide'){c.fillStyle='#ecd47b';c.beginPath();c.moveTo(30,30);c.lineTo(45,18);c.lineTo(61,30);c.closePath();c.fill();c.stroke();c.beginPath();c.moveTo(45,20);c.lineTo(45,42);c.stroke();}
     else if(pose==='float'){c.fillStyle='#c599a9';c.beginPath();c.arc(45,25,11,Math.PI,0);c.fill();c.beginPath();c.moveTo(34,25);c.lineTo(45,41);c.lineTo(56,25);c.stroke();}
     else if(pose==='climb'){c.strokeRect(42,23,11,20);for(let y=26;y<42;y+=5){c.beginPath();c.moveTo(42,y);c.lineTo(53,y);c.stroke();}}
     else if(['platform','stack'].includes(pose)){for(let i=0;i<3;i++)c.fillRect(pose==='stack'?43:34+i*7,40-(pose==='stack'?i*5:0),12,4);}
@@ -353,7 +368,7 @@ export function hazards(c,tick,theme,height=HEIGHT){
     c.fillStyle='#ffffff';for(let i=0;i<60;i++)c.fillRect(i*83%WIDTH,surface+6+i*17%18,2,1);
     c.restore();return;
   }
-  if(hazard==='void'){c.fillStyle='#0c1026';c.fillRect(0,height-28,WIDTH,28);for(let i=0;i<30;i++){c.fillStyle='#bfcaf166';c.fillRect((i*79+tick*.2)%WIDTH,height-25+i%20,1,1);}return;}
+  if(hazard==='void'){c.fillStyle='#0c1026';c.fillRect(0,height-28,WIDTH,28);for(let i=0;i<(['neon','food','sports','dino'].includes(theme)?0:30);i++){c.fillStyle='#bfcaf166';c.fillRect((i*79+tick*.2)%WIDTH,height-25+i%20,1,1);}return;}
   const lava=hazard==='lava'||theme==='clockwork',beach=theme==='beach',surface=height-(beach?72:28);
   c.save();
   const fill=c.createLinearGradient(0,surface,0,height);

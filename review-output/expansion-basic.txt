@@ -1,0 +1,19 @@
+✔ each named chapter has five matching landscapes and hazards (1.3898ms)
+✔ the swimming puzzle belongs to the beach, while mountain levels have snow (0.1585ms)
+✔ every campaign exit supports both outer feet across its entire base (72.5994ms)
+✔ legacy progress moves once into player one, new player starts empty (2.4576ms)
+✔ cloud merge retains best stars, rescues and fastest perfect time (0.3088ms)
+✔ accounts cannot be rebound or shared by different local players (0.5128ms)
+✔ malformed remote results are discarded (0.2335ms)
+✔ the oversized chew is real terrain a basher can tunnel through (8.7074ms)
+✔ a climber can scale the Drumstick and stand on its top (2.6601ms)
+✔ a scout can reach the exit using the supplied bashing and building budget (6.0376ms)
+✔ the candy necklace forms a walkable solid crossing (3.9302ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2700.4502

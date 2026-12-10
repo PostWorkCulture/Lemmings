@@ -1,0 +1,24 @@
+✔ 25 new campaign maps preserve existing IDs and form five coherent chapters (2.3313ms)
+✔ every new chapter has a majority-terrain map before any construction (303.5565ms)
+✔ all new maps need intervention rather than rescuing themselves (5046.4427ms)
+✔ new-level stars and current level survive profile and cloud merges (1.8092ms)
+✔ legacy progress moves once into player one, new player starts empty (2.3361ms)
+✔ cloud merge retains best stars, rescues and fastest perfect time (0.3437ms)
+✔ accounts cannot be rebound or shared by different local players (0.461ms)
+✔ malformed remote results are discarded (0.2378ms)
+✔ perfect rescues and saved counts use each level total (0.8089ms)
+✔ stars open at most the next two levels and only earlier stars count (1.1095ms)
+✔ three stars require completion, a perfect rescue and strictly under target time (0.2475ms)
+✔ old progress migrates without inventing a timed star (0.3118ms)
+✔ gold stars require a completed 20/20 rescue with zero losses (0.2197ms)
+✔ missing the target does not interrupt remaining lemmings (9.0858ms)
+✔ redesigned puzzles require a fresh perfect rescue while earlier unlocks remain (0.2729ms)
+✔ micro levels award full stars for their own total, with the same time rule (0.2206ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6111.1473

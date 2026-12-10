@@ -1,3 +1,4 @@
+import {newWorldBackground} from './new-world-art.js';
 import {chapterBackdrop} from './chapter-art.js';
 import {WORLDS} from './worlds.js';
 const TAU=Math.PI*2;
@@ -9,6 +10,7 @@ function pyramid(c,x,y,w,h){poly(c,[[x-w/2,y],[x,y-h],[x+w/2,y]],'#b3966a');poly
 function tower(c,x,y,h,color){c.fillStyle=color;c.fillRect(x-22,y-h,44,h);for(let i=0;i<4;i++)c.fillRect(x-25+i*14,y-h-8,10,12);c.fillStyle='#333c50';for(let yy=y-h+25;yy<y;yy+=35)c.fillRect(x-4,yy,8,17);}
 function crystal(c,x,y,h,color){poly(c,[[x-13,y],[x-17,y-h*.7],[x,y-h],[x+16,y-h*.7],[x+12,y]],color);poly(c,[[x,y-h],[x+16,y-h*.7],[x+12,y],[x,y]],'#d2e8ee44');}
 export function worldBackground(key,height=470,level=null){
+ const special=newWorldBackground(key,height);if(special)return special;
  const w=WORLDS.find(w=>w.key===key);if(!w)return null;
  const canvas=document.createElement('canvas');canvas.width=1000;canvas.height=height;const c=canvas.getContext('2d');
  if(key==='volcano'){

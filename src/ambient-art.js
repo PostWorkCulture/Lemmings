@@ -1,3 +1,4 @@
+import {newWorldAmbient} from './new-world-art.js';
 import {rocketHeight} from './levels.js';
 import {skyBalloon,mountainWeather,driftingClouds} from './chapter-art.js';
 import {drawWaterfalls} from './waterfall-art.js';
@@ -79,6 +80,7 @@ function rock(c,x,y,r,t,snow=false) {
 }
 function butterfly(c,x,y,t,color) {const flap=3+Math.abs(Math.sin(t))*5;oval(c,x-flap*.65,y,flap,6,color);oval(c,x+flap*.65,y,flap,6,color);oval(c,x,y,1.4,5,'#455653');}
 export function ambientWorld(c,tick,level) {
+ if(newWorldAmbient(c,tick,level))return;
  drawWaterfalls(c,tick,level);
  const key=level.theme, height=level.height||470, t=tick;
  if(key==='volcano'){

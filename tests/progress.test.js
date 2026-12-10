@@ -25,7 +25,7 @@ test('gold stars require a completed 20/20 rescue with zero losses',()=>{
  const good={completed:true,saved:20,total:20,lost:0};
  assert.equal(isPerfect(0,{0:good}),true);
  for(const bad of [20,19,{}, {...good,saved:19},{...good,lost:1},{...good,completed:false},{...good,total:19}])assert.equal(isPerfect(0,{0:bad}),false);
- assert.equal(isPerfect(0,{}),false);assert.equal(isPerfect(99,{99:good}),false);
+ assert.equal(isPerfect(0,{}),false);assert.equal(isPerfect(100,{100:good}),false);
 });
 test('missing the target does not interrupt remaining lemmings',()=>{
  const g=new Game();g.spawned=20;g.lost=5;g.saved=14;g.units=[{id:19,x:890,y:366,dir:1,state:'walk'}];

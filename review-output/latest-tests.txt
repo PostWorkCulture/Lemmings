@@ -1,0 +1,305 @@
+
+> lemmings-mossy-hollows@0.1.0 test
+> node --test
+
+✔ four themed chapters provide valid skills (16.7471ms)
+✔ basher removes soft wall but never steel (230.0655ms)
+✔ miner digs a continuous descending tunnel (34.4964ms)
+✔ permanent parachute prevents a lethal fall without duplicate spending (13.3071ms)
+✔ climber scales a wall and steps onto its top (21.0689ms)
+✔ platformer spans horizontally and stacker builds upward (77.7022ms)
+✔ jump crosses a short pit (12.98ms)
+✔ runner moves faster and turner reverses direction (15.1687ms)
+✔ attractor holds walkers until released (9.2715ms)
+✔ exploder sacrifices one lemming and respects steel (12.1855ms)
+✔ swimmer survives water but not lava (13.0897ms)
+✔ ladders and poles transport walkers to their destination (41.5943ms)
+✔ trampoline launches and safely lands a walker (19.3274ms)
+✔ switch permanently disables its timed trap and reset restores it (76.5846ms)
+✔ shuttle has stationary boarding windows and reaches both banks (10.6316ms)
+✔ factory cogs never intersect lava at any map depth (10.2003ms)
+✔ only cogs touching water generate contact splashes (1.4222ms)
+✔ Attractor releases the crowd with attract and no stock (16.6946ms)
+✔ Attractor releases the crowd with walk and no stock (5.5385ms)
+✔ toggling an Attractor never spends another assignment or refunds stock (2.5272ms)
+✔ early Basher approaches and cuts a wall forty pixels ahead using one skill (213.3423ms)
+✔ Basher approach expires in open air and still respects steel and cliffs (59.172ms)
+✔ a completed tunnel stops bashing rather than approaching another distant wall (62.1879ms)
+✔ Blocker toggles an existing blocker back to walking without spending stock (189.8692ms)
+✔ the final blocker can be released with zero stock and finish the level (19.855ms)
+✔ an exhausted Blocker tool cannot assign a new blocker (6.0784ms)
+✔ released blocker follows redirected crowd -1 using walk (4.1026ms)
+✔ released blocker follows redirected crowd -1 using block (19.8027ms)
+✔ released blocker follows redirected crowd 1 using walk (4.5394ms)
+✔ released blocker follows redirected crowd 1 using block (3.7911ms)
+✔ blocking again clears direction remembered from a previous job (20.7934ms)
+✔ Level 1: The Hollow Oak has a 20/20 solution within its skill budget (630.1395ms)
+✔ Level 1: recorded solution replays exactly (622.446ms)
+✔ Level 2: Woodland Crossing has a 20/20 solution within its skill budget (593.3713ms)
+✔ Level 2: recorded solution replays exactly (524.0251ms)
+✔ Level 3: The Hidden Hollow has a 20/20 solution within its skill budget (183.1633ms)
+✔ Level 3: recorded solution replays exactly (467.0447ms)
+✔ Level 4: The Old Sawmill has a 20/20 solution within its skill budget (1020.268ms)
+✔ Level 4: recorded solution replays exactly (1053.1064ms)
+✔ Level 5: Treetop Trail has a 20/20 solution within its skill budget (438.4163ms)
+✔ Level 5: recorded solution replays exactly (787.2927ms)
+✔ Level 6: The Palm Grove Locksmith has a 20/20 solution within its skill budget (1730.7968ms)
+✔ Level 6: recorded solution replays exactly (2510.801ms)
+✔ Level 7: The Shifting Dunes has a 20/20 solution within its skill budget (1943.9749ms)
+✔ Level 7: recorded solution replays exactly (1669.3526ms)
+✔ Level 8: Island Hopping has a 20/20 solution within its skill budget (4104.2115ms)
+✔ Level 8: recorded solution replays exactly (5683.5936ms)
+✔ Level 9: The Harbour Drawbridge has a 20/20 solution within its skill budget (1738.1251ms)
+✔ Level 9: recorded solution replays exactly (2551.1482ms)
+✔ Level 10: Clifftop Rescue has a 20/20 solution within its skill budget (1487.875ms)
+✔ Level 10: recorded solution replays exactly (1800.7965ms)
+✔ Level 11: The Split Glacier has a 20/20 solution within its skill budget (1759.2715ms)
+✔ Level 11: recorded solution replays exactly (3483.1184ms)
+✔ Level 12: Stairway to the Summit has a 20/20 solution within its skill budget (1168.6689ms)
+✔ Level 12: recorded solution replays exactly (1262.6586ms)
+✔ Level 13: The Frozen Arch has a 20/20 solution within its skill budget (392.3593ms)
+✔ Level 13: recorded solution replays exactly (1082.9604ms)
+✔ Level 14: Across the Avalanche Bowl has a 20/20 solution within its skill budget (672.3747ms)
+✔ Level 14: recorded solution replays exactly (1785.7386ms)
+✔ Level 15: Inside the Iceberg has a 20/20 solution within its skill budget (2631.6244ms)
+✔ Level 15: recorded solution replays exactly (2771.2512ms)
+✔ Level 16: The Opening Act has a 20/20 solution within its skill budget (1259.1809ms)
+✔ Level 16: recorded solution replays exactly (2623.0207ms)
+✔ Level 17: Big-Top Rendezvous has a 20/20 solution within its skill budget (1080.0089ms)
+✔ Level 17: recorded solution replays exactly (2285.0976ms)
+✔ Level 18: The Championship Circuit has a 20/20 solution within its skill budget (14712.9153ms)
+✔ Level 18: recorded solution replays exactly (19117.4385ms)
+✔ Level 19: Three-Ring Rescue has a 20/20 solution within its skill budget (1699.2209ms)
+✔ Level 19: recorded solution replays exactly (3139.3169ms)
+✔ Level 20: Last Performer Home has a 20/20 solution within its skill budget (1121.4758ms)
+✔ Level 20: recorded solution replays exactly (1888.9825ms)
+✔ switching levels resets terrain, stock, direction and rescue target (394.1907ms)
+✔ skills unavailable on a map cannot be spent (7.7422ms)
+✔ all twenty distinct soundtrack files contain audible, unclipped stereo PCM (2460.7632ms)
+✔ winning campaign routes use every available command, including the optional demolition route (22616.3494ms)
+✔ each named chapter has five matching landscapes and hazards (10.4483ms)
+✔ the swimming puzzle belongs to the beach, while mountain levels have snow (2.3288ms)
+✔ sliding, splashing and deaths each dispatch the right sound once (19.2137ms)
+✔ cloud only syncs the account linked to the active profile (6.6531ms)
+✔ cloud response merges new local results written while request was pending (6.7714ms)
+✔ four clearly labelled difficulty bands contain five maps each (3.9901ms)
+✖ remaining expedition maps require combinations of skills and extend below the viewport (47.0722ms)
+✔ tall world collision and hazard boundaries use the full map height (462.8224ms)
+✔ a lemming landing directly on a blocker cannot slip past (15.7404ms)
+✔ expedition difficulty rises through five core tools and longer action sequences (1.0871ms)
+✖ expedition roofed exits cannot be reached by dropping or digging in from above (403.9771ms)
+✔ steep dunes allow a 75 percent ascent then slide facing downhill (175.2028ms)
+✖ birds are rejected below terrain, outside the sky and below entrances (20.9293ms)
+✔ the first level can rescue all 20 with one of each skill (724.2804ms)
+✔ a recorded solution replays deterministically (367.2993ms)
+✖ doing nothing loses the level rather than walking across the gap (72.9668ms)
+✔ invalid assignments do not consume inventory (5.7001ms)
+✔ hard stone is immutable and cannot be dug (4.8954ms)
+✔ restart restores both terrain and counters (157.8293ms)
+✔ blockers turn an approaching walker and Walker releases them (23.8797ms)
+✔ a dangerous fall is fatal, a short fall is safe (26.7261ms)
+✔ entrance doors start closed and remain open throughout release (4.9574ms)
+✔ doors close only after the last lemming clears them (0.72ms)
+✔ spawn timing resets with a fresh level (197.1327ms)
+✔ every campaign exit supports both outer feet across its entire base (492.1558ms)
+✔ rescue count and victory wait for the complete portal animation (122.3289ms)
+✔ lemmings turn and approach the doorway from either direction (37.3075ms)
+✔ overlapping arrivals count once each and cannot receive new jobs (9.3216ms)
+✔ restart clears unfinished exit animations (32.2439ms)
+✔ fatal ground impact records one splat exactly on the landing floor (206.9543ms)
+✔ safe drops and parachute landings have no blood or impact event (14.7264ms)
+✔ water death triggers the kill effect (7.4423ms)
+✔ lava death triggers the kill effect (18.7502ms)
+✔ void death triggers the kill effect (10.3866ms)
+✔ sand death triggers the kill effect (3.448ms)
+✔ syrup death triggers the kill effect (20.1052ms)
+✔ crusher death triggers exactly one kill effect (22.4999ms)
+✔ laser death triggers exactly one kill effect (6.0114ms)
+✔ explosion and off-map deaths trigger visible kill effects (19.8323ms)
+✔ successful rescues never trigger the kill effect (15.7738ms)
+✔ drowning delays the loss and level result, and cannot receive skills (7.4008ms)
+✔ sharks appear for some water deaths and never target swimmers (39.8652ms)
+✔ only one shark can chase a group of drowning lemmings at once (17.4207ms)
+✔ legacy progress moves once into player one, new player starts empty (8.9274ms)
+✔ cloud merge retains best stars, rescues and fastest perfect time (1.9933ms)
+✔ accounts cannot be rebound or shared by different local players (1.7189ms)
+✔ malformed remote results are discarded (0.694ms)
+✖ five bottom entries climb toward a higher exit (7.402ms)
+✔ portal pairs lead to their own destination without counting a rescue (73.7962ms)
+✔ circus floor is solid and does not drown a short-falling lemming (37.4457ms)
+✖ higher rockets keep their original side and arrivals are temporary (214.5358ms)
+✔ stars open at most the next two levels and only earlier stars count (4.9077ms)
+✔ three stars require completion, a perfect rescue and strictly under target time (26.7585ms)
+✔ old progress migrates without inventing a timed star (18.3393ms)
+✔ gold stars require a completed 20/20 rescue with zero losses (3.0208ms)
+✔ missing the target does not interrupt remaining lemmings (152.6755ms)
+✔ redesigned puzzles require a fresh perfect rescue while earlier unlocks remain (0.8503ms)
+✔ ten bespoke puzzles have distinct inventories and puzzle identities (7.1885ms)
+✔ switches change actual gate and bridge collision, and restart restores both (69.8541ms)
+✔ rescue pole stays locked until the lower switch is reached (11.3511ms)
+✔ multiple entrances distribute exactly twenty lemmings in a repeatable sequence (30.9684ms)
+✔ one-way masonry resists excavation from the wrong side (80.3253ms)
+✔ Level 6 specialist obstacle cannot be solved by omitting stack (6954.1557ms)
+✔ Level 7 specialist obstacle cannot be solved by omitting bash (3285.7253ms)
+✔ Level 10 specialist obstacle cannot be solved by omitting float (4611.8712ms)
+✔ Level 9 specialist obstacle cannot be solved by omitting swim (12619.2024ms)
+✔ Level 16 specialist obstacle cannot be solved by omitting jump (10150.1183ms)
+✔ Level 17 specialist obstacle cannot be solved by omitting climb (11531.0975ms)
+✔ Level 19 specialist obstacle cannot be solved by omitting bash (29985.3623ms)
+✔ Level 20 specialist obstacle cannot be solved by omitting platform (805.4064ms)
+✔ the oversized chew is real terrain a basher can tunnel through (98.9389ms)
+✔ a climber can scale the Drumstick and stand on its top (31.6752ms)
+✔ a scout can reach the exit using the supplied bashing and building budget (39.1651ms)
+✔ the candy necklace forms a walkable solid crossing (41.7208ms)
+✔ all five mountain maps contain physical uneven snow terrain (344.038ms)
+✔ a walker climbs a snowbank and returns safely to its original ledge (50.1616ms)
+✔ soft snowbank crests can be excavated while original hard supports remain hard (126.2543ms)
+✔ each campaign chapter includes a majority-terrain adventure (1547.2639ms)
+✔ scenery cannot sit inside overlapping terrain or on excavated ground (211.958ms)
+✔ balloons keep five stable sky positions throughout every circus level (234.129ms)
+✔ a clear trunk cannot hide a canopy intersecting an adjacent wall (10.8228ms)
+✔ every authored waterfall lands in unobstructed level water (553.4019ms)
+✔ waterfalls remain continuous to the bottom of taller maps (19.9918ms)
+✔ level three has no waterfall scenery (0.7824ms)
+ℹ tests 159
+ℹ suites 0
+ℹ pass 153
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 154187.0639
+
+✖ failing tests:
+
+test at tests\difficulty.test.js:4:1
+✖ remaining expedition maps require combinations of skills and extend below the viewport (47.0722ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(l.objects.some(o=>o.type==='rubble'))
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/difficulty.test.js:4:316)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\difficulty.test.js:11:1
+✖ expedition roofed exits cannot be reached by dropping or digging in from above (403.9771ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 2
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/difficulty.test.js:13:57)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 2,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\dunes.test.js:11:1
+✖ birds are rejected below terrain, outside the sky and below entrances (20.9293ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/dunes.test.js:12:29)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\engine.test.js:26:1
+✖ doing nothing loses the level rather than walking across the gap (72.9668ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'win' !== 'lose'
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/engine.test.js:28:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'win',
+    expected: 'lose',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\portals-ascent.test.js:3:1
+✖ five bottom entries climb toward a higher exit (7.402ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  6 !== 5
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/portals-ascent.test.js:3:112)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 6,
+    expected: 5,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\portals-ascent.test.js:6:1
+✖ higher rockets keep their original side and arrivals are temporary (214.5358ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + {
+  +   age: 130,
+  +   duration: 133.33333333333334,
+  +   startY: 90,
+  +   x: 105,
+  +   y: 290
+  + }
+  - null
+  
+      at TestContext.<anonymous> (file:///C:/Users/user/OneDrive/Documents/AI/Projects/Lemmings/tests/portals-ascent.test.js:6:205)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { x: 105, y: 290, startY: 90, age: 130, duration: 133.33333333333334 },
+    expected: null,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
